@@ -1,0 +1,6 @@
+{
+  "parent": "marsmodterra:block/quantum_bench",
+  "textures": {
+    "north": "marsmodterra:block/quantum_bench_active"
+  }
+}

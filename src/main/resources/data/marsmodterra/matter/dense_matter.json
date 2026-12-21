@@ -1,0 +1,97 @@
+[
+  {
+    "material": {
+      "id": "metallic_hydrogen",
+      "category": "high_pressure_fluid",
+      "composition": {
+        "hydrogen": 1
+      },
+      "state": "conducting compressed hydrogen fluid",
+      "si": {
+        "densityKgM3": 600,
+        "heatCapacityJKgK": null,
+        "thermalConductivityWmK": null,
+        "halfLifeSeconds": null
+      },
+      "opticalBehavior": "metallic optical response; no precise spectrum modeled",
+      "crystalStructure": "not a free-standing crystal block",
+      "evidence": "EXPERIMENTALLY_ESTABLISHED",
+      "provenance": "Nellis et al. PRB 59 3434 (1999), fluid H at 140-180 GPa, ~2600-3000 K; docs/DENSE_MATTER.md"
+    },
+    "modelDensityKgM3": 600,
+    "minDensityKgM3": 500,
+    "maxDensityKgM3": 1000,
+    "minPressurePa": 140000000000,
+    "maxPressurePa": 180000000000,
+    "minKelvin": 2600,
+    "maxKelvin": 4000,
+    "presetKelvin": 3000,
+    "presetPressurePa": 150000000000,
+    "maximumUnits": 1000000,
+    "conductivitySm": 200000
+  },
+  {
+    "material": {
+      "id": "electron_degenerate_matter",
+      "category": "stellar_reference",
+      "composition": {
+        "carbon": 1
+      },
+      "state": "fully ionized carbon-12 ions and degenerate electrons",
+      "si": {
+        "densityKgM3": null,
+        "heatCapacityJKgK": null,
+        "thermalConductivityWmK": null,
+        "halfLifeSeconds": null
+      },
+      "opticalBehavior": "unknown detailed spectrum; not a glowing collectible substance",
+      "crystalStructure": "not a free-standing crystal block",
+      "evidence": "THEORETICALLY_SUPPORTED",
+      "provenance": "White-dwarf electron degeneracy; ideal relativistic fermion EOS with C-12 ions, no Coulomb/capture corrections; docs/DENSE_MATTER.md"
+    },
+    "modelDensityKgM3": 1000000000,
+    "minDensityKgM3": 100000000,
+    "maxDensityKgM3": 10000000000,
+    "minPressurePa": 1e+21,
+    "maxPressurePa": 1e+25,
+    "minKelvin": 100000,
+    "maxKelvin": 100000000,
+    "presetKelvin": 10000000,
+    "presetPressurePa": 1e+23,
+    "maximumUnits": 83333,
+    "conductivitySm": null
+  },
+  {
+    "material": {
+      "id": "neutron_star_matter",
+      "category": "nuclear_reference",
+      "composition": {
+        "neutron": 19,
+        "proton": 1,
+        "electron": 1
+      },
+      "state": "neutron-rich n/p/e nuclear-matter proxy",
+      "si": {
+        "densityKgM3": null,
+        "heatCapacityJKgK": null,
+        "thermalConductivityWmK": null,
+        "halfLifeSeconds": null
+      },
+      "opticalBehavior": "unknown; no visible nuclear-density block",
+      "crystalStructure": "not a free-standing crystal block",
+      "evidence": "THEORETICALLY_SUPPORTED",
+      "provenance": "NICER constrains neutron-star EOS; fixed 95% n / 5% p profile and small-sample containment are not observed bulk samples; docs/DENSE_MATTER.md"
+    },
+    "modelDensityKgM3": 280000000000000000,
+    "minDensityKgM3": 200000000000000000,
+    "maxDensityKgM3": 400000000000000000,
+    "minPressurePa": 1e+33,
+    "maxPressurePa": 1e+35,
+    "minKelvin": 1000000,
+    "maxKelvin": 1000000000,
+    "presetKelvin": 100000000,
+    "presetPressurePa": 1e+34,
+    "maximumUnits": 1000000,
+    "conductivitySm": null
+  }
+]

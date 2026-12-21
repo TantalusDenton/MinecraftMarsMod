@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "marsmodterra:block/muon_spectrometer"
+    }
+  }
+}

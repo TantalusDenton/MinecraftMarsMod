@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "active=false": {
+      "model": "marsmodterra:block/quantum_bench"
+    },
+    "active=true": {
+      "model": "marsmodterra:block/quantum_bench_active"
+    }
+  }
+}

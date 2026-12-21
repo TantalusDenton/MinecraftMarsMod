@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "minecraft:block/iron_block",
+    "up": "marsmodterra:block/stellar_chamber_top",
+    "north": "marsmodterra:block/stellar_chamber_front",
+    "south": "minecraft:block/iron_block",
+    "east": "minecraft:block/netherite_block",
+    "west": "minecraft:block/netherite_block",
+    "particle": "marsmodterra:block/stellar_chamber_front"
+  }
+}

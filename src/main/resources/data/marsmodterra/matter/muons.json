@@ -1,0 +1,46 @@
+[
+  {
+    "id": "muon",
+    "evidence": "EXPERIMENTALLY_ESTABLISHED",
+    "muonChargeE": -1,
+    "meanLifeSeconds": 0.0000021969811,
+    "captureRatePerSecond": 0,
+    "composition": "Free negative muon; elementary lepton",
+    "decayProducts": "electron + electron antineutrino + muon neutrino",
+    "captureProducts": "none in free-beam model",
+    "provenance": "PDG muon listing; docs/MUONS.md"
+  },
+  {
+    "id": "antimuon",
+    "evidence": "EXPERIMENTALLY_ESTABLISHED",
+    "muonChargeE": 1,
+    "meanLifeSeconds": 0.0000021969811,
+    "captureRatePerSecond": 0,
+    "composition": "Free positive antimuon; elementary antilepton",
+    "decayProducts": "positron + electron neutrino + muon antineutrino",
+    "captureProducts": "no ordinary proton/nuclear negative-muon capture",
+    "provenance": "PDG muon listing; docs/MUONS.md"
+  },
+  {
+    "id": "muonic_atom",
+    "evidence": "EXPERIMENTALLY_ESTABLISHED",
+    "muonChargeE": -1,
+    "meanLifeSeconds": 0.0000021969811,
+    "captureRatePerSecond": 714.9,
+    "composition": "Muonic hydrogen: proton with orbital negative muon replacing electron",
+    "decayProducts": "electron + electron antineutrino + muon neutrino; proton remains",
+    "captureProducts": "proton + muon -> neutron + muon neutrino; NO electron from capture",
+    "provenance": "PSI MuCap singlet capture rate 714.9 s^-1; free decay approximation; docs/MUONS.md"
+  },
+  {
+    "id": "muonic_water",
+    "evidence": "SPECULATIVE",
+    "muonChargeE": -1,
+    "meanLifeSeconds": 0.0000021969811,
+    "captureRatePerSecond": 101933.0127632703,
+    "composition": "Experimental stopped negative muon in water; oxygen-associated muonic state, not stable bulk H2O",
+    "decayProducts": "electron + electron antineutrino + muon neutrino; disrupted host",
+    "captureProducts": "O-16 -> excited N-16 residual + muon neutrino; possible neutron/gamma evaporation branches unresolved",
+    "provenance": "Water-target lifetime ~1.795 microseconds; aggregate capture-rate proxy, NOT a measured coherent muonic-water species; docs/MUONS.md"
+  }
+]

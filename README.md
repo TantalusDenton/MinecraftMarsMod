@@ -1,5 +1,28 @@
 # MarsModTerra
 
+Start here: [Player tutorial with in-game screenshots](docs/TUTORIAL.md).
+
+[Repository privacy and publication checks](docs/REPOSITORY_HYGIENE.md).
+
+Metallic hydrogen and stellar-density reference experiments:
+[DENSE_MATTER.md](docs/DENSE_MATTER.md).
+
+Quantum matter experiments (superfluid helium, Rb-87 BEC, Pb/Nb loops):
+[QUANTUM_MATTER.md](docs/QUANTUM_MATTER.md).
+
+Muon decay/capture experiments: [MUONS.md](docs/MUONS.md).
+
+Strange-matter candidates and QGP experiments: [QUARK_MATTER.md](docs/QUARK_MATTER.md).
+
+Hypothetical dark-matter detector and gravity demo: [DARK_MATTER.md](docs/DARK_MATTER.md).
+
+Antimatter gameplay and safety settings: [ANTIMATTER.md](docs/ANTIMATTER.md).
+
+Experimental addon work: see [Exotic Matter implementation ledger](docs/EXOTIC_MATTER.md)
+and [Ice phases and isotopes](docs/ICE_ISOTOPES.md)
+for the repository audit, playable Ice II/III chamber, physics sources, controls,
+tests, and the explicit list of unimplemented matter families.
+
 MarsModTerra is a Minecraft Forge 1.20.1 world-generation mod that turns a new world into a silent, lifeless Mars. Choose **Mars — Lifeless Red Planet** from the Create New World screen, or use `/mars` to travel to the standalone Mars dimension.
 
 ## World features
@@ -31,6 +54,19 @@ On Linux or macOS:
 ```
 
 The finished jar is written to `build/libs/`.
+
+## Playing with Elementarium
+
+The development play setup includes Elementarium 1.0.1 for Forge 1.20.1
+(published as `ptmaterials-1.0.1.jar`, CurseForge file 8434005).
+Launch Minecraft with both mods using `./gradlew.bat runClient` on Windows,
+or `./gradlew runClient` on Linux/macOS. Gradle downloads Elementarium automatically.
+JEI and KubeJS are optional and are not installed by this setup.
+
+For a separate launcher installation, place the MarsModTerra jar and the
+[compatible Elementarium jar](https://www.curseforge.com/minecraft/mc-mods/elementarium/files/8434005)
+in that Forge 1.20.1 instance's `mods` folder. Elementarium remains a separate mod;
+it is not bundled into the MarsModTerra jar.
 
 ## Terrain generation and customization
 

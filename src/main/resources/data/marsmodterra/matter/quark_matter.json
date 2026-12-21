@@ -1,0 +1,44 @@
+[
+  {
+    "id": "strange_matter",
+    "composition": "Hypothesized up/down/strange quark matter; fractions unknown",
+    "evidence": "SPECULATIVE",
+    "measuredDensityKgM3": null,
+    "halfLifeSeconds": null,
+    "maximumBaryons": 1000000,
+    "modelDensityKgM3": 400000000000000000,
+    "minPressurePa": 1e+34,
+    "minKelvin": 1,
+    "maxKelvin": 10000000000,
+    "minEnergyDensityJm3": 0,
+    "provenance": "docs/QUARK_MATTER.md; nuclear-density hypothesis and chamber operating thresholds, not measured phase boundaries"
+  },
+  {
+    "id": "strangelet",
+    "composition": "Small hypothesized up/down/strange quark droplet; fractions unknown",
+    "evidence": "SPECULATIVE",
+    "measuredDensityKgM3": null,
+    "halfLifeSeconds": null,
+    "maximumBaryons": 1000,
+    "modelDensityKgM3": 400000000000000000,
+    "minPressurePa": 1e+34,
+    "minKelvin": 1,
+    "maxKelvin": 10000000000,
+    "minEnergyDensityJm3": 0,
+    "provenance": "docs/QUARK_MATTER.md; small u/d/s quark-matter candidate, stability unknown"
+  },
+  {
+    "id": "quark_gluon_plasma",
+    "composition": "Deconfined quarks, antiquarks and gluons; net baryon budget only",
+    "evidence": "EXPERIMENTALLY_ESTABLISHED",
+    "measuredDensityKgM3": null,
+    "halfLifeSeconds": null,
+    "maximumBaryons": 1000,
+    "modelDensityKgM3": 400000000000000000,
+    "minPressurePa": 0,
+    "minKelvin": 2000000000000,
+    "maxKelvin": 4000000000000,
+    "minEnergyDensityJm3": 1.6e+35,
+    "provenance": "docs/QUARK_MATTER.md; physical QGP established, long-lived machine/volume are simulation proxies"
+  }
+]

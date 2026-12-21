@@ -1,0 +1,47 @@
+[
+  {
+    "id": "superfluid_helium_3",
+    "element": "helium",
+    "evidence": "EXPERIMENTALLY_ESTABLISHED",
+    "criticalTemperatureK": 0.00093,
+    "lowFieldLimitTesla": 0,
+    "maximumPressurePa": 10000,
+    "provenance": "Near-saturated-vapour-pressure ~0.93 mK calibration, not a full He-3 A/B phase diagram; docs/QUANTUM_MATTER.md"
+  },
+  {
+    "id": "superfluid_helium_4",
+    "element": "helium",
+    "evidence": "EXPERIMENTALLY_ESTABLISHED",
+    "criticalTemperatureK": 2.17,
+    "lowFieldLimitTesla": 0,
+    "maximumPressurePa": 10000,
+    "provenance": "Rounded low-pressure lambda transition; NIST TN1334: 2.1768 K at saturated vapour pressure; docs/QUANTUM_MATTER.md"
+  },
+  {
+    "id": "rubidium_87_bec",
+    "element": "rubidium",
+    "evidence": "EXPERIMENTALLY_ESTABLISHED",
+    "criticalTemperatureK": 1.7e-7,
+    "lowFieldLimitTesla": 0,
+    "maximumPressurePa": 1e-8,
+    "provenance": "NIST First 70 Years of BEC: 170 nK onset; calibrated 2000-atom harmonic trap, apparatus-dependent Tc; docs/QUANTUM_MATTER.md"
+  },
+  {
+    "id": "lead_superconductor",
+    "element": "lead",
+    "evidence": "EXPERIMENTALLY_ESTABLISHED",
+    "criticalTemperatureK": 7.193,
+    "lowFieldLimitTesla": 0.0803,
+    "maximumPressurePa": 200000,
+    "provenance": "NASA Superconductivity supplement, type-I Pb Tc and Bc(0); docs/QUANTUM_MATTER.md"
+  },
+  {
+    "id": "niobium_superconductor",
+    "element": "niobium",
+    "evidence": "EXPERIMENTALLY_ESTABLISHED",
+    "criticalTemperatureK": 9.25,
+    "lowFieldLimitTesla": 0.05,
+    "maximumPressurePa": 200000,
+    "provenance": "Finnemore/high-purity Nb Tc; 0.05 T is conservative FIXTURE cutoff, NOT measured Hc2 or Hc1; docs/QUANTUM_MATTER.md"
+  }
+]
