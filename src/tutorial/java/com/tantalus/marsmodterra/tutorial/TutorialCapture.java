@@ -31,10 +31,10 @@ public final class TutorialCapture {
     private static final String WORLD="MarsModTerra Tutorial";
     private static final String[] FILES={"01-laboratory.png","02-ice-ii.png","03-ice-iii.png",
         "04-helium-3.png","05-condensate.png","06-superconductor.png","07-metallic-hydrogen.png",
-        "08-electron-degenerate.png","09-nuclear-matter.png","10-nuclear-outcome.png","11-isotope-analysis.png"};
+        "08-electron-degenerate.png","09-nuclear-matter.png","10-nuclear-outcome.png","11-isotope-analysis.png","12-survival-fabricator.png"};
     private static boolean launched,queued;
     private static volatile boolean ready;
-    private static int scene,waitTicks,warmup,startupTicks;
+    private static int scene=Boolean.getBoolean("marsmodterra.research.capture")?11:0,waitTicks,warmup,startupTicks;
     private static volatile String heading="";
     private static volatile List<String> readout=List.of();
     @SubscribeEvent public static void tick(TickEvent.ClientTickEvent event) {
@@ -54,7 +54,8 @@ public final class TutorialCapture {
                     access.registryOrThrow(Registries.WORLD_PRESET).getHolderOrThrow(ResourceKey.create(Registries.WORLD_PRESET,
                         new ResourceLocation(MarsModTerra.MODID,"mars"))).value().createWorldDimensions());
         }
-        if(mc.player==null || mc.level==null || mc.getSingleplayerServer()==null || mc.screen!=null) return;
+        if(mc.player==null || mc.level==null || mc.getSingleplayerServer()==null
+                || mc.screen!=null && !(scene>=11 && mc.screen instanceof com.tantalus.marsmodterra.client.ResearchScreen)) return;
         if(++warmup<60) return;
         if(scene>=FILES.length) { if(++waitTicks>30) mc.stop(); return; }
         if(!queued) {
@@ -123,6 +124,14 @@ public final class TutorialCapture {
                 }
                 readout=List.of(c.readout(),"Confined microscopic sample. No stellar-density cube or environmental damage.");
             }
+            case 11 -> {
+                level.setBlockAndUpdate(ANCHOR,ResearchContent.FABRICATOR.get().defaultBlockState());
+                var source=(ResearchBlockEntity)level.getBlockEntity(ANCHOR);
+                source.charge(180000); source.seal(true);
+                source.inventory().insertItem(0,new ItemStack(ResearchContent.VIAL.get()),false);
+                source.inventory().insertItem(1,new ItemStack(net.minecraft.world.item.Items.WATER_BUCKET),false);
+                net.minecraftforge.network.NetworkHooks.openScreen(player,source,ANCHOR);
+            }
             default -> {
                 level.setBlockAndUpdate(ANCHOR,MatterContent.CHAMBER.get().defaultBlockState());
                 var cell=IsotopeContent.cell("helium_3",1370000);
@@ -136,7 +145,7 @@ public final class TutorialCapture {
     }
     @SubscribeEvent public static void render(RenderGuiEvent.Post event) {
         var mc=Minecraft.getInstance();
-        if(!ready || mc.player==null || scene>=FILES.length) return;
+        if(!ready || mc.player==null || scene>=FILES.length || scene==11) return;
         var graphics=event.getGuiGraphics(); int width=Math.min(590,graphics.guiWidth()-20);
         var lines=new ArrayList<net.minecraft.util.FormattedCharSequence>();
         for(String text:readout) lines.addAll(mc.font.split(Component.literal(text),width-18));
@@ -145,6 +154,13 @@ public final class TutorialCapture {
         int y=34; for(var line:lines) { graphics.drawString(mc.font,line,16,y,0xFFE7EDF3,false); y+=11; }
         if(waitTicks<65) return;
         graphics.flush();
+        capture(mc);
+    }
+    @SubscribeEvent public static void screen(net.minecraftforge.client.event.ScreenEvent.Render.Post event) {
+        if(scene!=11 || !ready || waitTicks<65 || !(event.getScreen() instanceof com.tantalus.marsmodterra.client.ResearchScreen)) return;
+        event.getGuiGraphics().flush(); capture(Minecraft.getInstance());
+    }
+    private static void capture(Minecraft mc) {
         try {
             Path output=Path.of(System.getProperty("marsmodterra.tutorial.output"));
             Files.createDirectories(output);

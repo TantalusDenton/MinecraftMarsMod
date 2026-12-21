@@ -2,6 +2,7 @@
   "replace": false,
   "values": [
     "marsmodterra:quantum_bench",
-    "marsmodterra:stellar_containment_chamber"
+    "marsmodterra:stellar_containment_chamber",
+    "marsmodterra:research_fabricator"
   ]
 }

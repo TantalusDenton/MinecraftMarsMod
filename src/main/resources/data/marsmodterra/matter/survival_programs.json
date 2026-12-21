@@ -1,0 +1,725 @@
+[
+  {
+    "id": "protium",
+    "label": "Protium sampling",
+    "inputs": "Vial + water bucket",
+    "notes": "Finite water fraction; bulk excess discarded, bucket returned.",
+    "output": "marsmodterra:protium_sample",
+    "route": "item",
+    "amount": 1000000000000,
+    "fe": 20000,
+    "ticks": 100,
+    "beam": false,
+    "minimumCreationJ": 0,
+    "feedBaryons": 0,
+    "productBaryons": 0,
+    "feeds": [
+      {
+        "item": "marsmodterra:specimen_vial",
+        "count": 1,
+        "minimumAtoms": 0
+      },
+      {
+        "item": "minecraft:water_bucket",
+        "count": 1,
+        "minimumAtoms": 0
+      }
+    ]
+  },
+  {
+    "id": "deuterium",
+    "label": "Deuterium enrichment",
+    "inputs": "Vial + water bucket + 2 coal/charcoal",
+    "notes": "Heavy-water fractionation approximation; not nuclear transmutation.",
+    "output": "marsmodterra:deuterium_sample",
+    "route": "item",
+    "amount": 1000000000,
+    "fe": 80000,
+    "ticks": 160,
+    "beam": false,
+    "minimumCreationJ": 0,
+    "feedBaryons": 0,
+    "productBaryons": 0,
+    "feeds": [
+      {
+        "item": "marsmodterra:specimen_vial",
+        "count": 1,
+        "minimumAtoms": 0
+      },
+      {
+        "item": "minecraft:water_bucket",
+        "count": 1,
+        "minimumAtoms": 0
+      },
+      {
+        "item": "#minecraft:coals",
+        "count": 2,
+        "minimumAtoms": 0
+      }
+    ]
+  },
+  {
+    "id": "helium_mixture",
+    "label": "Rock-gas helium assay",
+    "inputs": "Vial + 8 granite + blaze powder",
+    "notes": "Degassing feedstock is a gameplay geological assumption; analyzer uses a declared reference isotope mix.",
+    "output": "marsmodterra:helium_mixture_sample",
+    "route": "item",
+    "amount": 1,
+    "fe": 80000,
+    "ticks": 160,
+    "beam": false,
+    "minimumCreationJ": 0,
+    "feedBaryons": 0,
+    "productBaryons": 0,
+    "feeds": [
+      {
+        "item": "marsmodterra:specimen_vial",
+        "count": 1,
+        "minimumAtoms": 0
+      },
+      {
+        "item": "minecraft:granite",
+        "count": 8,
+        "minimumAtoms": 0
+      },
+      {
+        "item": "minecraft:blaze_powder",
+        "count": 1,
+        "minimumAtoms": 0
+      }
+    ]
+  },
+  {
+    "id": "helium_3",
+    "label": "Helium-3 separation",
+    "inputs": "Vial + helium mixture",
+    "notes": "Partitions only the reference He-3 fraction; remainder discarded. Analyzer separation recovers both fractions.",
+    "output": "marsmodterra:helium_3_sample",
+    "route": "item",
+    "amount": 1370000,
+    "fe": 120000,
+    "ticks": 180,
+    "beam": false,
+    "minimumCreationJ": 0,
+    "feedBaryons": 0,
+    "productBaryons": 0,
+    "feeds": [
+      {
+        "item": "marsmodterra:specimen_vial",
+        "count": 1,
+        "minimumAtoms": 0
+      },
+      {
+        "item": "marsmodterra:helium_mixture_sample",
+        "count": 1,
+        "minimumAtoms": 0
+      }
+    ]
+  },
+  {
+    "id": "helium_4",
+    "label": "Helium-4 separation",
+    "inputs": "Vial + helium mixture",
+    "notes": "Partitions only the reference He-4 fraction; remainder discarded.",
+    "output": "marsmodterra:helium_4_sample",
+    "route": "item",
+    "amount": 999998630000,
+    "fe": 40000,
+    "ticks": 120,
+    "beam": false,
+    "minimumCreationJ": 0,
+    "feedBaryons": 0,
+    "productBaryons": 0,
+    "feeds": [
+      {
+        "item": "marsmodterra:specimen_vial",
+        "count": 1,
+        "minimumAtoms": 0
+      },
+      {
+        "item": "marsmodterra:helium_mixture_sample",
+        "count": 1,
+        "minimumAtoms": 0
+      }
+    ]
+  },
+  {
+    "id": "tritium",
+    "label": "D-D tritium branch",
+    "inputs": "Vial + TWO deuterium cells (>=1000 atoms each)",
+    "notes": "D + D -> T + proton. Confined hot beam-target approximation; all reaction output energy dumped, no FE generation.",
+    "output": "marsmodterra:tritium_sample",
+    "route": "item",
+    "amount": 1000,
+    "fe": 500000,
+    "ticks": 240,
+    "beam": true,
+    "minimumCreationJ": 0,
+    "feedBaryons": 4000,
+    "productBaryons": 3000,
+    "feeds": [
+      {
+        "item": "marsmodterra:specimen_vial",
+        "count": 1,
+        "minimumAtoms": 0
+      },
+      {
+        "item": "marsmodterra:deuterium_sample",
+        "count": 2,
+        "minimumAtoms": 1000
+      }
+    ]
+  },
+  {
+    "id": "carbon_12",
+    "label": "Carbon-12 separation",
+    "inputs": "Vial + 2 coal/charcoal",
+    "notes": "Finite carbon isotope sample; bulk feed and other isotopes discarded.",
+    "output": "marsmodterra:carbon_12_sample",
+    "route": "item",
+    "amount": 1000000000000,
+    "fe": 20000,
+    "ticks": 100,
+    "beam": false,
+    "minimumCreationJ": 0,
+    "feedBaryons": 0,
+    "productBaryons": 0,
+    "feeds": [
+      {
+        "item": "marsmodterra:specimen_vial",
+        "count": 1,
+        "minimumAtoms": 0
+      },
+      {
+        "item": "#minecraft:coals",
+        "count": 2,
+        "minimumAtoms": 0
+      }
+    ]
+  },
+  {
+    "id": "carbon_14",
+    "label": "Modern-carbon tracer assay",
+    "inputs": "Vial + 4 charcoal",
+    "notes": "Assumes freshly made charcoal with modern radiocarbon. Coal is not accepted for this trace assay.",
+    "output": "marsmodterra:carbon_14_sample",
+    "route": "item",
+    "amount": 1000000,
+    "fe": 100000,
+    "ticks": 180,
+    "beam": false,
+    "minimumCreationJ": 0,
+    "feedBaryons": 0,
+    "productBaryons": 0,
+    "feeds": [
+      {
+        "item": "marsmodterra:specimen_vial",
+        "count": 1,
+        "minimumAtoms": 0
+      },
+      {
+        "item": "minecraft:charcoal",
+        "count": 4,
+        "minimumAtoms": 0
+      }
+    ]
+  },
+  {
+    "id": "uranium_235",
+    "label": "Uranium-235 trace enrichment",
+    "inputs": "Vial + 16 granite + copper ingot",
+    "notes": "Microscopic trace-U leach/enrichment reference for isotope analysis.",
+    "output": "marsmodterra:uranium_235_sample",
+    "route": "item",
+    "amount": 1000000000,
+    "fe": 200000,
+    "ticks": 240,
+    "beam": false,
+    "minimumCreationJ": 0,
+    "feedBaryons": 0,
+    "productBaryons": 0,
+    "feeds": [
+      {
+        "item": "marsmodterra:specimen_vial",
+        "count": 1,
+        "minimumAtoms": 0
+      },
+      {
+        "item": "minecraft:granite",
+        "count": 16,
+        "minimumAtoms": 0
+      },
+      {
+        "item": "minecraft:copper_ingot",
+        "count": 1,
+        "minimumAtoms": 0
+      }
+    ]
+  },
+  {
+    "id": "uranium_238",
+    "label": "Uranium-238 trace assay",
+    "inputs": "Vial + 8 granite",
+    "notes": "Consumes bulk rock for a microscopic isotope reference; ore abundance is an explicit gameplay assumption.",
+    "output": "marsmodterra:uranium_238_sample",
+    "route": "item",
+    "amount": 1000000000000,
+    "fe": 60000,
+    "ticks": 160,
+    "beam": false,
+    "minimumCreationJ": 0,
+    "feedBaryons": 0,
+    "productBaryons": 0,
+    "feeds": [
+      {
+        "item": "marsmodterra:specimen_vial",
+        "count": 1,
+        "minimumAtoms": 0
+      },
+      {
+        "item": "minecraft:granite",
+        "count": 8,
+        "minimumAtoms": 0
+      }
+    ]
+  },
+  {
+    "id": "rubidium_87",
+    "label": "Rubidium-87 trap preparation",
+    "inputs": "Vial + 16 granite + copper ingot",
+    "notes": "Trace-rubidium separation; 2000 Rb-87 atoms, not a permanent condensate.",
+    "output": "marsmodterra:rubidium_87_reference",
+    "route": "item",
+    "amount": 2000,
+    "fe": 100000,
+    "ticks": 200,
+    "beam": false,
+    "minimumCreationJ": 0,
+    "feedBaryons": 0,
+    "productBaryons": 0,
+    "feeds": [
+      {
+        "item": "marsmodterra:specimen_vial",
+        "count": 1,
+        "minimumAtoms": 0
+      },
+      {
+        "item": "minecraft:granite",
+        "count": 16,
+        "minimumAtoms": 0
+      },
+      {
+        "item": "minecraft:copper_ingot",
+        "count": 1,
+        "minimumAtoms": 0
+      }
+    ]
+  },
+  {
+    "id": "lead_loop",
+    "label": "Lead loop fabrication",
+    "inputs": "Vial + 16 granite + 2 copper ingots",
+    "notes": "Trace-lead recovery and calibrated ordinary loop fixture; quantum state requires the cold bench.",
+    "output": "marsmodterra:lead_loop_reference",
+    "route": "item",
+    "amount": 1,
+    "fe": 100000,
+    "ticks": 200,
+    "beam": false,
+    "minimumCreationJ": 0,
+    "feedBaryons": 0,
+    "productBaryons": 0,
+    "feeds": [
+      {
+        "item": "marsmodterra:specimen_vial",
+        "count": 1,
+        "minimumAtoms": 0
+      },
+      {
+        "item": "minecraft:granite",
+        "count": 16,
+        "minimumAtoms": 0
+      },
+      {
+        "item": "minecraft:copper_ingot",
+        "count": 2,
+        "minimumAtoms": 0
+      }
+    ]
+  },
+  {
+    "id": "niobium_loop",
+    "label": "Niobium loop fabrication",
+    "inputs": "Vial + 32 granite + 2 copper ingots",
+    "notes": "Trace-niobium recovery model; no duplicate Elementarium element or automatic superconductivity.",
+    "output": "marsmodterra:niobium_loop_reference",
+    "route": "item",
+    "amount": 1,
+    "fe": 150000,
+    "ticks": 240,
+    "beam": false,
+    "minimumCreationJ": 0,
+    "feedBaryons": 0,
+    "productBaryons": 0,
+    "feeds": [
+      {
+        "item": "marsmodterra:specimen_vial",
+        "count": 1,
+        "minimumAtoms": 0
+      },
+      {
+        "item": "minecraft:granite",
+        "count": 32,
+        "minimumAtoms": 0
+      },
+      {
+        "item": "minecraft:copper_ingot",
+        "count": 2,
+        "minimumAtoms": 0
+      }
+    ]
+  },
+  {
+    "id": "dark_calibration",
+    "label": "Dark-matter detector calibration",
+    "inputs": "Vial + echo shard + compass + paper",
+    "notes": "SPECULATIVE candidate calibration control, not manufacture or identification of actual dark matter.",
+    "output": "marsmodterra:dark_matter_calibration_card",
+    "route": "item",
+    "amount": 1,
+    "fe": 250000,
+    "ticks": 240,
+    "beam": false,
+    "minimumCreationJ": 0,
+    "feedBaryons": 0,
+    "productBaryons": 0,
+    "feeds": [
+      {
+        "item": "marsmodterra:specimen_vial",
+        "count": 1,
+        "minimumAtoms": 0
+      },
+      {
+        "item": "minecraft:echo_shard",
+        "count": 1,
+        "minimumAtoms": 0
+      },
+      {
+        "item": "minecraft:compass",
+        "count": 1,
+        "minimumAtoms": 0
+      },
+      {
+        "item": "minecraft:paper",
+        "count": 1,
+        "minimumAtoms": 0
+      }
+    ]
+  },
+  {
+    "id": "nuclear_preparation",
+    "label": "Nuclear preparation credit",
+    "inputs": "Vial + C-12 cell (>=834 atoms) + echo shard + netherite scrap",
+    "notes": "Funded 10000-baryon preparation card. Hypothetical neutronization/containment occurs only in an armed stellar chamber.",
+    "output": "marsmodterra:nuclear_matter_reference",
+    "route": "item",
+    "amount": 10000,
+    "fe": 2000000,
+    "ticks": 600,
+    "beam": true,
+    "minimumCreationJ": 0.000001,
+    "feedBaryons": 10008,
+    "productBaryons": 10000,
+    "feeds": [
+      {
+        "item": "marsmodterra:specimen_vial",
+        "count": 1,
+        "minimumAtoms": 0
+      },
+      {
+        "item": "marsmodterra:carbon_12_sample",
+        "count": 1,
+        "minimumAtoms": 834
+      },
+      {
+        "item": "minecraft:echo_shard",
+        "count": 1,
+        "minimumAtoms": 0
+      },
+      {
+        "item": "minecraft:netherite_scrap",
+        "count": 1,
+        "minimumAtoms": 0
+      }
+    ]
+  },
+  {
+    "id": "antimatter_positron",
+    "label": "Pair production: positron",
+    "inputs": "Vial + protium cell (>=1000 atoms)",
+    "notes": "Pair rest energy prepaid; ordinary counterpart dumped. Supported transfer lifetime starts at production; use a prepared antimatter trap.",
+    "output": "marsmodterra:positron_capsule",
+    "route": "item",
+    "amount": 1000,
+    "fe": 250000,
+    "ticks": 300,
+    "beam": true,
+    "minimumCreationJ": 1e-9,
+    "feedBaryons": 0,
+    "productBaryons": 0,
+    "feeds": [
+      {
+        "item": "marsmodterra:specimen_vial",
+        "count": 1,
+        "minimumAtoms": 0
+      },
+      {
+        "item": "marsmodterra:protium_sample",
+        "count": 1,
+        "minimumAtoms": 1000
+      }
+    ]
+  },
+  {
+    "id": "antimatter_antiproton",
+    "label": "Pair production: antiproton",
+    "inputs": "Vial + protium cell (>=1000 atoms)",
+    "notes": "Pair rest energy prepaid; ordinary counterpart dumped. Supported transfer lifetime starts at production; use a prepared antimatter trap.",
+    "output": "marsmodterra:antiproton_capsule",
+    "route": "item",
+    "amount": 1000,
+    "fe": 1000000,
+    "ticks": 300,
+    "beam": true,
+    "minimumCreationJ": 0.000001,
+    "feedBaryons": 0,
+    "productBaryons": 0,
+    "feeds": [
+      {
+        "item": "marsmodterra:specimen_vial",
+        "count": 1,
+        "minimumAtoms": 0
+      },
+      {
+        "item": "marsmodterra:protium_sample",
+        "count": 1,
+        "minimumAtoms": 1000
+      }
+    ]
+  },
+  {
+    "id": "antimatter_antihydrogen",
+    "label": "Antihydrogen transfer capsule",
+    "inputs": "Vial + protium cell (>=1000 atoms) + blue ice",
+    "notes": "Pair rest energy prepaid; ordinary counterpart dumped. Supported transfer lifetime starts at production; use a prepared antimatter trap.",
+    "output": "marsmodterra:antihydrogen_capsule",
+    "route": "item",
+    "amount": 1000,
+    "fe": 1500000,
+    "ticks": 300,
+    "beam": true,
+    "minimumCreationJ": 0.000001,
+    "feedBaryons": 0,
+    "productBaryons": 0,
+    "feeds": [
+      {
+        "item": "marsmodterra:specimen_vial",
+        "count": 1,
+        "minimumAtoms": 0
+      },
+      {
+        "item": "marsmodterra:protium_sample",
+        "count": 1,
+        "minimumAtoms": 1000
+      },
+      {
+        "item": "minecraft:blue_ice",
+        "count": 1,
+        "minimumAtoms": 0
+      }
+    ]
+  },
+  {
+    "id": "antimatter_sample",
+    "label": "Contained antimatter sample",
+    "inputs": "Vial + protium cell (>=1000 atoms) + blue ice",
+    "notes": "Pair rest energy prepaid; ordinary counterpart dumped. Supported transfer lifetime starts at production; use a prepared antimatter trap.",
+    "output": "marsmodterra:antimatter_sample",
+    "route": "item",
+    "amount": 1000,
+    "fe": 1500000,
+    "ticks": 300,
+    "beam": true,
+    "minimumCreationJ": 0.000001,
+    "feedBaryons": 0,
+    "productBaryons": 0,
+    "feeds": [
+      {
+        "item": "marsmodterra:specimen_vial",
+        "count": 1,
+        "minimumAtoms": 0
+      },
+      {
+        "item": "marsmodterra:protium_sample",
+        "count": 1,
+        "minimumAtoms": 1000
+      },
+      {
+        "item": "minecraft:blue_ice",
+        "count": 1,
+        "minimumAtoms": 0
+      }
+    ]
+  },
+  {
+    "id": "muon",
+    "label": "Particle beam: muon",
+    "inputs": "Vial + protium cell (>=1000 atoms)",
+    "notes": "Pair production with opposite-charge partner dumped; direct delivery to adjacent powered spectrometer. Prepare its host first.",
+    "output": "MUON",
+    "route": "muon",
+    "amount": 1000,
+    "fe": 500000,
+    "ticks": 240,
+    "beam": true,
+    "minimumCreationJ": 1e-7,
+    "feedBaryons": 0,
+    "productBaryons": 0,
+    "feeds": [
+      {
+        "item": "marsmodterra:specimen_vial",
+        "count": 1,
+        "minimumAtoms": 0
+      },
+      {
+        "item": "marsmodterra:protium_sample",
+        "count": 1,
+        "minimumAtoms": 1000
+      }
+    ]
+  },
+  {
+    "id": "antimuon",
+    "label": "Particle beam: antimuon",
+    "inputs": "Vial + protium cell (>=1000 atoms)",
+    "notes": "Pair production with opposite-charge partner dumped; direct delivery to adjacent powered spectrometer. Prepare its host first.",
+    "output": "ANTIMUON",
+    "route": "muon",
+    "amount": 1000,
+    "fe": 500000,
+    "ticks": 240,
+    "beam": true,
+    "minimumCreationJ": 1e-7,
+    "feedBaryons": 0,
+    "productBaryons": 0,
+    "feeds": [
+      {
+        "item": "marsmodterra:specimen_vial",
+        "count": 1,
+        "minimumAtoms": 0
+      },
+      {
+        "item": "marsmodterra:protium_sample",
+        "count": 1,
+        "minimumAtoms": 1000
+      }
+    ]
+  },
+  {
+    "id": "strange_matter",
+    "label": "Contained strange matter",
+    "inputs": "Vial + C-12 cell (>=84 atoms) + ender pearl",
+    "notes": "SPECULATIVE quark-matter candidate; prepare adjacent quark chamber with iron. No catalytic world conversion.",
+    "output": "STRANGE_MATTER",
+    "route": "quark",
+    "amount": 1000,
+    "fe": 1000000,
+    "ticks": 300,
+    "beam": true,
+    "minimumCreationJ": 0,
+    "feedBaryons": 1008,
+    "productBaryons": 1000,
+    "feeds": [
+      {
+        "item": "marsmodterra:specimen_vial",
+        "count": 1,
+        "minimumAtoms": 0
+      },
+      {
+        "item": "marsmodterra:carbon_12_sample",
+        "count": 1,
+        "minimumAtoms": 84
+      },
+      {
+        "item": "minecraft:ender_pearl",
+        "count": 1,
+        "minimumAtoms": 0
+      }
+    ]
+  },
+  {
+    "id": "strangelet",
+    "label": "Contained strangelet",
+    "inputs": "Vial + C-12 cell (>=84 atoms) + ender pearl",
+    "notes": "SPECULATIVE quark-matter candidate; prepare adjacent quark chamber with iron. No catalytic world conversion.",
+    "output": "STRANGELET",
+    "route": "quark",
+    "amount": 1000,
+    "fe": 1000000,
+    "ticks": 300,
+    "beam": true,
+    "minimumCreationJ": 0,
+    "feedBaryons": 1008,
+    "productBaryons": 1000,
+    "feeds": [
+      {
+        "item": "marsmodterra:specimen_vial",
+        "count": 1,
+        "minimumAtoms": 0
+      },
+      {
+        "item": "marsmodterra:carbon_12_sample",
+        "count": 1,
+        "minimumAtoms": 84
+      },
+      {
+        "item": "minecraft:ender_pearl",
+        "count": 1,
+        "minimumAtoms": 0
+      }
+    ]
+  },
+  {
+    "id": "quark_gluon_plasma",
+    "label": "Contained quark gluon plasma",
+    "inputs": "Vial + C-12 cell (>=84 atoms) + ender pearl",
+    "notes": "Time-expanded collision pulse; prepare adjacent quark chamber with blaze powder. No portable permanent plasma.",
+    "output": "QUARK_GLUON_PLASMA",
+    "route": "quark",
+    "amount": 1000,
+    "fe": 2000000,
+    "ticks": 300,
+    "beam": true,
+    "minimumCreationJ": 0.0001,
+    "feedBaryons": 1008,
+    "productBaryons": 1000,
+    "feeds": [
+      {
+        "item": "marsmodterra:specimen_vial",
+        "count": 1,
+        "minimumAtoms": 0
+      },
+      {
+        "item": "marsmodterra:carbon_12_sample",
+        "count": 1,
+        "minimumAtoms": 84
+      },
+      {
+        "item": "minecraft:ender_pearl",
+        "count": 1,
+        "minimumAtoms": 0
+      }
+    ]
+  }
+]

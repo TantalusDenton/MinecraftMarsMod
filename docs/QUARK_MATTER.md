@@ -59,10 +59,9 @@ becomes a hadronic-residue record. Samples also settle automatically when their
 deadline passes in a player inventory or as a dropped item.
 
 Survival chamber recipe: iron/glass/iron; redstone/lodestone/redstone;
-iron/blast-furnace/iron. No sample production recipe is provided.
-Creative cells stand in for externally prepared laboratory initial conditions.
-A survival accelerator, production-energy accounting and extraction of actual
-identified hadrons remain future work.
+iron/blast-furnace/iron. Version 1.1.0 adds [Survival beam production](SURVIVAL.md)
+with finite feed, paid energy and direct delivery into a prepared adjacent chamber.
+Detailed accelerator transport and identified-hadron extraction remain abstracted.
 
 ## Sample scale, physical conditions and approximations
 
@@ -108,8 +107,9 @@ ordinary-matter conversion is implemented.
 ## Energy, safety and persistence
 
 The chamber receives FE but cannot output it. FE and consumed reagents are gameplay
-operating costs, not physical accelerator joules. Initial cell production is not
-modeled. There is no recipe that manufactures exotic rest mass from a small FE input.
+operating costs. The Survival fabricator separately records its declared
+production-joule calibration and creation budget; chamber operating FE does not
+redefine that ledger. No machine outputs harvested FE or manufactures unbounded mass.
 
 On QGP insertion, a finite thermal proxy is recorded:
 

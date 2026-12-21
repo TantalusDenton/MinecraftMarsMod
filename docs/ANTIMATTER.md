@@ -52,9 +52,9 @@ Ordinary Minecraft item despawn/deletion is not a physical process and is not
 modeled as a recoverable annihilation event.
 
 The trap recipe is iron/glass/iron; redstone/lodestone/redstone; iron/copper/iron.
-The trap accepts Forge Energy on all sides and never outputs FE. There is no
-survival antiparticle production recipe: a future accelerator must account for
-production and capture costs before this can become a survival production chain.
+The trap accepts Forge Energy on all sides and never outputs FE. Version 1.1.0
+adds [paid Survival pair production](SURVIVAL.md) in the research fabricator,
+with both rest masses funded and transfer support starting at completion.
 
 ## Physical quantities versus gameplay
 

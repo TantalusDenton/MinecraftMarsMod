@@ -29,7 +29,7 @@ public final class DenseMatterContent {
                 lines.add(Component.literal("Finite laboratory INITIAL-CONDITION card, not portable nuclear matter"));
                 lines.add(Component.literal(referenceBaryons(stack)+" baryons: 95% neutron / 5% proton + neutralizing electrons proxy"));
                 lines.add(Component.literal("THEORETICALLY_SUPPORTED matter profile; SPECULATIVE preparation and containment"));
-                lines.add(Component.literal("Consumed only by an armed, powered nuclear-mode chamber; creative reference only"));
+                lines.add(Component.literal("Funded preparation card: research fabricator; consume in an armed nuclear-mode chamber"));
             }
         });
     public static final RegistryObject<Item> OUTCOME=MarsModTerra.ITEMS.register("nuclear_relaxation_record",NuclearOutcomeItem::new);

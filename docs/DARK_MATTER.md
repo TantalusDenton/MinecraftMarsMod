@@ -11,7 +11,7 @@ Registered IDs:
 
 - marsmodterra:dark_matter_cloud — invisible, non-colliding experimental source entity.
 - marsmodterra:dark_matter_detector — craftable ordinary instrument block.
-- marsmodterra:dark_matter_calibration_card — creative-only experiment initialization tool.
+- marsmodterra:dark_matter_calibration_card — consumable Survival calibration control.
 
 The detector block is made of ordinary material and has normal collision. The
 candidate itself has no block, voxel collision, visible renderer, pickup/drop,
@@ -31,12 +31,12 @@ Restart ./gradlew.bat runClient to load the new content.
     /give @s marsmodterra:dark_matter_calibration_card
 
 Survival detector recipe: iron/glass/iron; redstone/compass/redstone;
-iron/quartz/iron. The calibration card has no survival recipe.
+iron/quartz/iron. The calibration card is produced by the [research fabricator](SURVIVAL.md).
 
 Place the detector and right-click with redstone to add 2000 FE (dust is consumed
 outside creative). Forge Energy cables may also supply the instrument.
-In creative, right-click a nearby surface with the card to initialize a reference
-cloud above it. At most four calibration clouds may be initialized within eight
+Right-click a nearby surface with the card to initialize a reference
+cloud above it; Survival use consumes the card. At most four calibration clouds may be initialized within eight
 blocks of that location. The cloud is intentionally invisible. This is a chosen
 experimental initial condition, not collection or manufacture of identified matter.
 

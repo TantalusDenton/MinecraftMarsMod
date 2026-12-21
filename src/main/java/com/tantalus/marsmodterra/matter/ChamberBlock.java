@@ -19,6 +19,19 @@ public final class ChamberBlock extends Block implements EntityBlock {
         var chamber=(ChamberBlockEntity)level.getBlockEntity(pos);
         if (chamber==null) return InteractionResult.PASS;
         var held=player.getItemInHand(hand); var item=held.getItem();
+        if(item==Items.PAPER && chamber.hasSample()) {
+            var record=chamber.displaySample();
+            var tag=record.getOrCreateTag(); tag.putBoolean("PhaseReport",true);
+            tag.putDouble("RecordedK",chamber.kelvin()); tag.putDouble("RecordedPa",chamber.pascal());
+            record.setHoverName(Component.literal(chamber.phase()+" — Phase Measurement Record"));
+            if(!player.isCreative()) held.shrink(1);
+            if(!player.addItem(record)) player.drop(record,false);
+            return InteractionResult.CONSUME;
+        }
+        if(held.hasTag() && held.getTag().getBoolean("PhaseReport")) {
+            player.displayClientMessage(Component.literal("This is a non-material phase record. Analyze it offhand; load ordinary water to repeat the experiment."),false);
+            return InteractionResult.CONSUME;
+        }
         if (!chamber.hasSample() && item==Items.WATER_BUCKET) {
             chamber.insert();
             if (!player.isCreative()) player.setItemInHand(hand,new ItemStack(Items.BUCKET));

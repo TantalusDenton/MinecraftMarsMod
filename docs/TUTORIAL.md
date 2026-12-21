@@ -1,9 +1,11 @@
 # MarsModTerra: player tutorial
 
 This guide covers the Mars world and every currently implemented matter family.
-For your first experiments, use **a separate Creative world with cheats enabled**.
-Several exotic samples are creative laboratory references: a survival recipe for
-the instrument does not mean the mod includes a survival particle accelerator.
+Version 1.1.0 includes **Survival production for every implemented matter family**.
+Start with the [Survival production guide](SURVIVAL.md): craft the research
+fabricator, supply finite feed and FE, and connect prepared receivers for timed beams.
+No cheats are required. The `/give` commands below are optional Creative/debug
+shortcuts, not the Survival acquisition route.
 
 You need Minecraft Java **1.20.1**, **Forge 47.4.10**, MarsModTerra, and
 **Elementarium 1.0.1**. Use the compatible Elementarium
@@ -136,8 +138,9 @@ tabletop containment device is **SPECULATIVE**.
 
 ## 4. Neutron-star-like nuclear matter and safe release
 
-This profile starts from a creative **initial-condition card**, not a survival
-reaction that turns cheap blocks into neutron-star material.
+This profile starts from a **funded preparation card** made by the research
+fabricator from finite C-12 feed and beam work. The card is a preparation credit,
+not portable neutron-star matter; actual confinement still requires the stellar chamber.
 
 ```mcfunction
 /give @s marsmodterra:nuclear_matter_reference
@@ -216,7 +219,7 @@ does not become the modeled condensate.
 
 At **50 nK**, expect a condensate fraction near **0.975** and comparator output
 14. Glass again disables the trap; blaze powder warms it. Either removes the
-condensate response. The 2000-atom Rb-87 reference is creative-only preparation.
+condensate response. The 2000-atom Rb-87 reference is prepared by the research fabricator.
 
 ### Superconductors
 
@@ -291,7 +294,7 @@ shows all four instruments.
 | Experiment | Try it | What to observe |
 | --- | --- | --- |
 | Antimatter | Charge trap; prepare with iron for positrons/antiprotons, or blue ice for antihydrogen; then obtain and insert the corresponding capsule | Positive masses, finite support time, and bounded annihilation accounting based on both reacting masses. Shift-stick deliberately disables trap containment. |
-| Dark matter | Charge detector; in Creative, right-click a nearby surface with `dark_matter_calibration_card`; read detector empty-handed | Invisible/non-colliding SPECULATIVE cloud, a detector signal, and weak bounded attraction of dropped items only. The paper card is a control, not dark matter. |
+| Dark matter | Produce a calibration card, charge detector, right-click a nearby surface with the card, then read detector empty-handed | Consumed Survival control for an invisible/non-colliding SPECULATIVE model cloud; no identified dark-matter manufacture. |
 | Strange matter / strangelets | Charge quark chamber; prepare with iron; then obtain and insert `strange_matter_sample` or `strangelet_sample` | SPECULATIVE finite baryon sample that relaxes safely to a hadronic outcome, with no world conversion. |
 | Quark-gluon plasma | Charge the same chamber; prepare with blaze powder; only then obtain `quark_gluon_plasma_sample` | An established physical state represented with expanded time and speculative containment; it hadronizes outside supported conditions. |
 | Muons / antimuons | Charge spectrometer, select free beam with iron, then obtain `muon_sample` or `antimuon_sample` | Distinct decay products. Default free-muon mean life is expanded to 40 ticks, so the active population falls quickly. |

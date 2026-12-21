@@ -1,5 +1,9 @@
 # MarsModTerra
 
+**Survival Research release 1.1.0:** [download and install](docs/INSTALL.md),
+then follow the [Survival production guide](docs/SURVIVAL.md). All implemented
+matter families now have funded acquisition or measurement/recovery paths.
+
 Start here: [Player tutorial with in-game screenshots](docs/TUTORIAL.md).
 
 [Repository privacy and publication checks](docs/REPOSITORY_HYGIENE.md).
