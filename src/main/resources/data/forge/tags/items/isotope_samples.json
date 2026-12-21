@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "marsmodterra:helium_3_sample",
+    "marsmodterra:helium_4_sample",
+    "marsmodterra:protium_sample",
+    "marsmodterra:deuterium_sample",
+    "marsmodterra:tritium_sample",
+    "marsmodterra:carbon_12_sample",
+    "marsmodterra:carbon_14_sample",
+    "marsmodterra:uranium_235_sample",
+    "marsmodterra:uranium_238_sample"
+  ]
+}

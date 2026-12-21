@@ -20,6 +20,31 @@ build
 # other
 eclipse
 run
+run-data
+
+# Private runtime state, credentials and host-specific diagnostics
+.env
+.env.*
+!.env.example
+*.log
+*.hprof
+hs_err_pid*
+replay_pid*
+crash-reports/
+logs/
+screenshots/
+usercache.json
+usernamecache.json
+servers.dat*
+options.txt
+local.properties
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+.vscode/
 
 # Files from Forge MDK
 forge*changelog.txt

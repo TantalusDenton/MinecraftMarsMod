@@ -1,0 +1,51 @@
+[
+  {
+    "phase": "ice_ii",
+    "minK": 210,
+    "maxK": 230,
+    "minPa": 250000000,
+    "maxPa": 350000000
+  },
+  {
+    "phase": "ice_iii",
+    "minK": 245,
+    "maxK": 250,
+    "minPa": 250000000,
+    "maxPa": 350000000
+  },
+  {
+    "phase": "ice_v",
+    "minK": 245,
+    "maxK": 260,
+    "minPa": 450000000,
+    "maxPa": 550000000
+  },
+  {
+    "phase": "ice_vi",
+    "minK": 265,
+    "maxK": 280,
+    "minPa": 1000000000,
+    "maxPa": 1200000000
+  },
+  {
+    "phase": "ice_vii",
+    "minK": 290,
+    "maxK": 330,
+    "minPa": 2500000000,
+    "maxPa": 4000000000
+  },
+  {
+    "phase": "ice_viii",
+    "minK": 220,
+    "maxK": 250,
+    "minPa": 2500000000,
+    "maxPa": 4000000000
+  },
+  {
+    "phase": "superionic_ice",
+    "minK": 2200,
+    "maxK": 3000,
+    "minPa": 120000000000,
+    "maxPa": 180000000000
+  }
+]

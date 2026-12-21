@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "marsmodterra:item/nuclear_matter_reference"
+  }
+}

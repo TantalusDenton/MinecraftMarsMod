@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "active=false": {
+      "model": "marsmodterra:block/stellar_containment_chamber"
+    },
+    "active=true": {
+      "model": "marsmodterra:block/stellar_containment_chamber_active"
+    }
+  }
+}

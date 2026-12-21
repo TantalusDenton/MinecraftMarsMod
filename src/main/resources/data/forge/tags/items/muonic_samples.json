@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "marsmodterra:muon_sample",
+    "marsmodterra:antimuon_sample",
+    "marsmodterra:muonic_atom_sample",
+    "marsmodterra:muonic_water_sample"
+  ]
+}

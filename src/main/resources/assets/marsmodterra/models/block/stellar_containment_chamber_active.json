@@ -1,0 +1,6 @@
+{
+  "parent": "marsmodterra:block/stellar_containment_chamber",
+  "textures": {
+    "north": "marsmodterra:block/stellar_chamber_active"
+  }
+}

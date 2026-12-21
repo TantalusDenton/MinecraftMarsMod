@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "marsmodterra:positron_capsule",
+    "marsmodterra:antiproton_capsule",
+    "marsmodterra:antihydrogen_capsule",
+    "marsmodterra:antimatter_sample"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "marsmodterra:strange_matter_sample",
+    "marsmodterra:strangelet_sample",
+    "marsmodterra:quark_gluon_plasma_sample"
+  ]
+}

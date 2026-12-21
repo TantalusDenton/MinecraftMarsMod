@@ -64,11 +64,20 @@ public class MarsModTerra
             .icon(() -> CO2_ICE_ITEM.get().getDefaultInstance())
             .displayItems((parameters, output) -> {
                 output.accept(CO2_ICE_ITEM.get());
+                com.tantalus.marsmodterra.matter.MatterContent.display(output);
             }).build());
 
     public MarsModTerra(FMLJavaModLoadingContext context)
     {
         IEventBus modEventBus = context.getModEventBus();
+        context.registerConfig(net.minecraftforge.fml.config.ModConfig.Type.SERVER,
+                com.tantalus.marsmodterra.matter.AntimatterConfig.SPEC);
+        context.registerConfig(net.minecraftforge.fml.config.ModConfig.Type.SERVER,
+                com.tantalus.marsmodterra.matter.DarkMatterConfig.SPEC,"marsmodterra-dark-matter.toml");
+        context.registerConfig(net.minecraftforge.fml.config.ModConfig.Type.SERVER,
+                com.tantalus.marsmodterra.matter.QuarkMatterConfig.SPEC,"marsmodterra-quark-matter.toml");
+        context.registerConfig(net.minecraftforge.fml.config.ModConfig.Type.SERVER,
+                com.tantalus.marsmodterra.matter.MuonConfig.SPEC,"marsmodterra-muons.toml");
 
         modEventBus.addListener(this::commonSetup);
 
@@ -76,6 +85,7 @@ public class MarsModTerra
         ITEMS.register(modEventBus);
         CREATIVE_MODE_TABS.register(modEventBus);
         ModWorldCarvers.WORLD_CARVERS.register(modEventBus);
+        com.tantalus.marsmodterra.matter.MatterContent.register(modEventBus);
 
         MinecraftForge.EVENT_BUS.register(this);
 

@@ -1,0 +1,347 @@
+[
+  {
+    "id": "ice_ih",
+    "category": "water_polymorph",
+    "composition": {
+      "hydrogen": 2,
+      "oxygen": 1
+    },
+    "state": "solid",
+    "si": {
+      "densityKgM3": 916.7,
+      "referenceTemperatureK": 273.15,
+      "referencePressurePa": 101325,
+      "heatCapacityJKgK": null,
+      "thermalConductivityWMK": null,
+      "electricalConductivitySM": null,
+      "halfLifeSeconds": null,
+      "strengthPa": null
+    },
+    "opticalBehavior": "Transparent bulk reference; simplified opaque sample icon",
+    "crystalStructure": "Hexagonal, proton-disordered",
+    "evidence": "EXPERIMENTALLY_ESTABLISHED",
+    "provenance": "docs/EXOTIC_MATTER.md; approximate reference values, not an equation of state"
+  },
+  {
+    "id": "ice_ii",
+    "category": "water_polymorph",
+    "composition": {
+      "hydrogen": 2,
+      "oxygen": 1
+    },
+    "state": "solid",
+    "si": {
+      "densityKgM3": 1160,
+      "referenceTemperatureK": 230,
+      "referencePressurePa": 300000000,
+      "heatCapacityJKgK": null,
+      "thermalConductivityWMK": null,
+      "electricalConductivitySM": null,
+      "halfLifeSeconds": null,
+      "strengthPa": null
+    },
+    "opticalBehavior": "Transparent bulk reference; simplified opaque sample icon",
+    "crystalStructure": "Rhombohedral, proton-ordered",
+    "evidence": "EXPERIMENTALLY_ESTABLISHED",
+    "provenance": "docs/EXOTIC_MATTER.md; approximate reference values, not an equation of state"
+  },
+  {
+    "id": "ice_iii",
+    "category": "water_polymorph",
+    "composition": {
+      "hydrogen": 2,
+      "oxygen": 1
+    },
+    "state": "solid",
+    "si": {
+      "densityKgM3": 1160,
+      "referenceTemperatureK": 250,
+      "referencePressurePa": 300000000,
+      "heatCapacityJKgK": null,
+      "thermalConductivityWMK": null,
+      "electricalConductivitySM": null,
+      "halfLifeSeconds": null,
+      "strengthPa": null
+    },
+    "opticalBehavior": "Transparent bulk reference; simplified opaque sample icon",
+    "crystalStructure": "Tetragonal, proton-disordered",
+    "evidence": "EXPERIMENTALLY_ESTABLISHED",
+    "provenance": "docs/EXOTIC_MATTER.md; approximate reference values, not an equation of state"
+  },
+  {
+    "id": "liquid_water",
+    "category": "water_polymorph",
+    "composition": {
+      "hydrogen": 2,
+      "oxygen": 1
+    },
+    "state": "liquid",
+    "si": {
+      "densityKgM3": 998.2,
+      "referenceTemperatureK": 293.15,
+      "referencePressurePa": 101325,
+      "heatCapacityJKgK": null,
+      "thermalConductivityWMK": null,
+      "electricalConductivitySM": null,
+      "halfLifeSeconds": null,
+      "strengthPa": null
+    },
+    "opticalBehavior": "Transparent bulk reference; simplified opaque sample icon",
+    "crystalStructure": "Liquid H₂O",
+    "evidence": "EXPERIMENTALLY_ESTABLISHED",
+    "provenance": "docs/EXOTIC_MATTER.md; approximate reference values, not an equation of state"
+  },
+  {
+    "id": "unresolved_water",
+    "category": "water_polymorph",
+    "composition": {
+      "hydrogen": 2,
+      "oxygen": 1
+    },
+    "state": "unknown",
+    "si": {
+      "densityKgM3": null,
+      "referenceTemperatureK": null,
+      "referencePressurePa": 101325,
+      "heatCapacityJKgK": null,
+      "thermalConductivityWMK": null,
+      "electricalConductivitySM": null,
+      "halfLifeSeconds": null,
+      "strengthPa": null
+    },
+    "opticalBehavior": "Unknown",
+    "crystalStructure": "Unresolved state; outside calibrated model",
+    "evidence": "SPECULATIVE",
+    "provenance": "docs/EXOTIC_MATTER.md; approximate reference values, not an equation of state"
+  },
+  {
+    "id": "ice_v",
+    "category": "water_polymorph",
+    "composition": {
+      "hydrogen": 2,
+      "oxygen": 1
+    },
+    "state": "solid",
+    "si": {
+      "densityKgM3": 1233,
+      "referenceTemperatureK": 250,
+      "referencePressurePa": 500000000,
+      "heatCapacityJKgK": null,
+      "thermalConductivityWMK": null,
+      "electricalConductivitySM": null,
+      "halfLifeSeconds": null,
+      "strengthPa": null
+    },
+    "opticalBehavior": "Transparent bulk reference; simplified opaque sample icon",
+    "crystalStructure": "Monoclinic; proton-disordered",
+    "evidence": "EXPERIMENTALLY_ESTABLISHED",
+    "provenance": "docs/ICE_ISOTOPES.md; approximate reference, density not an equation of state"
+  },
+  {
+    "id": "ice_vi",
+    "category": "water_polymorph",
+    "composition": {
+      "hydrogen": 2,
+      "oxygen": 1
+    },
+    "state": "solid",
+    "si": {
+      "densityKgM3": 1310,
+      "referenceTemperatureK": 270,
+      "referencePressurePa": 1100000000,
+      "heatCapacityJKgK": null,
+      "thermalConductivityWMK": null,
+      "electricalConductivitySM": null,
+      "halfLifeSeconds": null,
+      "strengthPa": null
+    },
+    "opticalBehavior": "Transparent bulk reference; simplified opaque sample icon",
+    "crystalStructure": "Tetragonal; interpenetrating networks",
+    "evidence": "EXPERIMENTALLY_ESTABLISHED",
+    "provenance": "docs/ICE_ISOTOPES.md; approximate reference, density not an equation of state"
+  },
+  {
+    "id": "ice_vii",
+    "category": "water_polymorph",
+    "composition": {
+      "hydrogen": 2,
+      "oxygen": 1
+    },
+    "state": "solid",
+    "si": {
+      "densityKgM3": 1650,
+      "referenceTemperatureK": 300,
+      "referencePressurePa": 3000000000,
+      "heatCapacityJKgK": null,
+      "thermalConductivityWMK": null,
+      "electricalConductivitySM": null,
+      "halfLifeSeconds": null,
+      "strengthPa": null
+    },
+    "opticalBehavior": "Transparent bulk reference; simplified opaque sample icon",
+    "crystalStructure": "Cubic; proton-disordered",
+    "evidence": "EXPERIMENTALLY_ESTABLISHED",
+    "provenance": "docs/ICE_ISOTOPES.md; approximate reference, density not an equation of state"
+  },
+  {
+    "id": "ice_viii",
+    "category": "water_polymorph",
+    "composition": {
+      "hydrogen": 2,
+      "oxygen": 1
+    },
+    "state": "solid",
+    "si": {
+      "densityKgM3": null,
+      "referenceTemperatureK": 240,
+      "referencePressurePa": 3000000000,
+      "heatCapacityJKgK": null,
+      "thermalConductivityWMK": null,
+      "electricalConductivitySM": null,
+      "halfLifeSeconds": null,
+      "strengthPa": null
+    },
+    "opticalBehavior": "Transparent bulk reference; simplified opaque sample icon",
+    "crystalStructure": "Tetragonal; proton-ordered; pressure-dependent density",
+    "evidence": "EXPERIMENTALLY_ESTABLISHED",
+    "provenance": "docs/ICE_ISOTOPES.md; approximate reference, density not an equation of state"
+  },
+  {
+    "id": "ice_ix",
+    "category": "water_polymorph",
+    "composition": {
+      "hydrogen": 2,
+      "oxygen": 1
+    },
+    "state": "solid",
+    "si": {
+      "densityKgM3": 1160,
+      "referenceTemperatureK": 140,
+      "referencePressurePa": 300000000,
+      "heatCapacityJKgK": null,
+      "thermalConductivityWMK": null,
+      "electricalConductivitySM": null,
+      "halfLifeSeconds": null,
+      "strengthPa": null
+    },
+    "opticalBehavior": "Transparent bulk reference; simplified opaque sample icon",
+    "crystalStructure": "Tetragonal; proton-ordered; metastable III cooling product",
+    "evidence": "EXPERIMENTALLY_ESTABLISHED",
+    "provenance": "docs/ICE_ISOTOPES.md; approximate reference, density not an equation of state"
+  },
+  {
+    "id": "ice_xi",
+    "category": "water_polymorph",
+    "composition": {
+      "hydrogen": 2,
+      "oxygen": 1
+    },
+    "state": "solid",
+    "si": {
+      "densityKgM3": null,
+      "referenceTemperatureK": 60,
+      "referencePressurePa": 101325,
+      "heatCapacityJKgK": null,
+      "thermalConductivityWMK": null,
+      "electricalConductivitySM": null,
+      "halfLifeSeconds": null,
+      "strengthPa": null
+    },
+    "opticalBehavior": "Transparent bulk reference; simplified opaque sample icon",
+    "crystalStructure": "Orthorhombic; proton-ordered; preparation-dependent",
+    "evidence": "EXPERIMENTALLY_ESTABLISHED",
+    "provenance": "docs/ICE_ISOTOPES.md; approximate reference, density not an equation of state"
+  },
+  {
+    "id": "ice_ic",
+    "category": "water_polymorph",
+    "composition": {
+      "hydrogen": 2,
+      "oxygen": 1
+    },
+    "state": "solid",
+    "si": {
+      "densityKgM3": null,
+      "referenceTemperatureK": 150,
+      "referencePressurePa": 101325,
+      "heatCapacityJKgK": null,
+      "thermalConductivityWMK": null,
+      "electricalConductivitySM": null,
+      "halfLifeSeconds": null,
+      "strengthPa": null
+    },
+    "opticalBehavior": "Transparent bulk reference; simplified opaque sample icon",
+    "crystalStructure": "Cubic; metastable; preparation-dependent",
+    "evidence": "EXPERIMENTALLY_ESTABLISHED",
+    "provenance": "docs/ICE_ISOTOPES.md; approximate reference, density not an equation of state"
+  },
+  {
+    "id": "amorphous_ice",
+    "category": "water_polymorph",
+    "composition": {
+      "hydrogen": 2,
+      "oxygen": 1
+    },
+    "state": "solid",
+    "si": {
+      "densityKgM3": 940,
+      "referenceTemperatureK": 80,
+      "referencePressurePa": 101325,
+      "heatCapacityJKgK": null,
+      "thermalConductivityWMK": null,
+      "electricalConductivitySM": null,
+      "halfLifeSeconds": null,
+      "strengthPa": null
+    },
+    "opticalBehavior": "Transparent bulk reference; simplified opaque sample icon",
+    "crystalStructure": "Low-density amorphous; quenched metastable glass",
+    "evidence": "EXPERIMENTALLY_ESTABLISHED",
+    "provenance": "docs/ICE_ISOTOPES.md; approximate reference, density not an equation of state"
+  },
+  {
+    "id": "superionic_ice",
+    "category": "water_polymorph",
+    "composition": {
+      "hydrogen": 2,
+      "oxygen": 1
+    },
+    "state": "superionic",
+    "si": {
+      "densityKgM3": null,
+      "referenceTemperatureK": 2500,
+      "referencePressurePa": 150000000000,
+      "heatCapacityJKgK": null,
+      "thermalConductivityWMK": null,
+      "electricalConductivitySM": 10000,
+      "halfLifeSeconds": null,
+      "strengthPa": null
+    },
+    "opticalBehavior": "Transparent bulk reference; simplified opaque sample icon",
+    "crystalStructure": "Oxygen lattice with mobile hydrogen ions",
+    "evidence": "EXPERIMENTALLY_ESTABLISHED",
+    "provenance": "docs/ICE_ISOTOPES.md; approximate reference, density not an equation of state"
+  },
+  {
+    "id": "water_vapor",
+    "category": "water_polymorph",
+    "composition": {
+      "hydrogen": 2,
+      "oxygen": 1
+    },
+    "state": "gas",
+    "si": {
+      "densityKgM3": null,
+      "referenceTemperatureK": 400,
+      "referencePressurePa": 101325,
+      "heatCapacityJKgK": null,
+      "thermalConductivityWMK": null,
+      "electricalConductivitySM": null,
+      "halfLifeSeconds": null,
+      "strengthPa": null
+    },
+    "opticalBehavior": "Transparent bulk reference; simplified opaque sample icon",
+    "crystalStructure": "Gaseous water; idealized hot recovered charge",
+    "evidence": "EXPERIMENTALLY_ESTABLISHED",
+    "provenance": "docs/ICE_ISOTOPES.md; approximate reference, density not an equation of state"
+  }
+]

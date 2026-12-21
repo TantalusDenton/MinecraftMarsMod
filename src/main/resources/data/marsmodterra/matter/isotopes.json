@@ -1,0 +1,101 @@
+[
+  {
+    "id": "helium_3",
+    "element": "helium",
+    "protons": 2,
+    "neutrons": 1,
+    "atomicMassDa": 3.016029322,
+    "halfLifeYears": null,
+    "daughter": null,
+    "radiation": "none",
+    "provenance": "docs/ICE_ISOTOPES.md; rounded isotope atomic masses and first-step decay data"
+  },
+  {
+    "id": "helium_4",
+    "element": "helium",
+    "protons": 2,
+    "neutrons": 2,
+    "atomicMassDa": 4.0026032545,
+    "halfLifeYears": null,
+    "daughter": null,
+    "radiation": "none",
+    "provenance": "docs/ICE_ISOTOPES.md; rounded isotope atomic masses and first-step decay data"
+  },
+  {
+    "id": "protium",
+    "element": "hydrogen",
+    "protons": 1,
+    "neutrons": 0,
+    "atomicMassDa": 1.007825032,
+    "halfLifeYears": null,
+    "daughter": null,
+    "radiation": "none",
+    "provenance": "docs/ICE_ISOTOPES.md; rounded isotope atomic masses and first-step decay data"
+  },
+  {
+    "id": "deuterium",
+    "element": "hydrogen",
+    "protons": 1,
+    "neutrons": 1,
+    "atomicMassDa": 2.014101778,
+    "halfLifeYears": null,
+    "daughter": null,
+    "radiation": "none",
+    "provenance": "docs/ICE_ISOTOPES.md; rounded isotope atomic masses and first-step decay data"
+  },
+  {
+    "id": "tritium",
+    "element": "hydrogen",
+    "protons": 1,
+    "neutrons": 2,
+    "atomicMassDa": 3.016049282,
+    "halfLifeYears": 12.32,
+    "daughter": "helium_3",
+    "radiation": "beta_minus + electron_antineutrino",
+    "provenance": "docs/ICE_ISOTOPES.md; rounded isotope atomic masses and first-step decay data"
+  },
+  {
+    "id": "carbon_12",
+    "element": "carbon",
+    "protons": 6,
+    "neutrons": 6,
+    "atomicMassDa": 12,
+    "halfLifeYears": null,
+    "daughter": null,
+    "radiation": "none",
+    "provenance": "docs/ICE_ISOTOPES.md; rounded isotope atomic masses and first-step decay data"
+  },
+  {
+    "id": "carbon_14",
+    "element": "carbon",
+    "protons": 6,
+    "neutrons": 8,
+    "atomicMassDa": 14.003241989,
+    "halfLifeYears": 5730,
+    "daughter": "nitrogen_14",
+    "radiation": "beta_minus + electron_antineutrino",
+    "provenance": "docs/ICE_ISOTOPES.md; rounded isotope atomic masses and first-step decay data"
+  },
+  {
+    "id": "uranium_235",
+    "element": "uranium",
+    "protons": 92,
+    "neutrons": 143,
+    "atomicMassDa": 235.0439299,
+    "halfLifeYears": 703800000,
+    "daughter": "thorium_231",
+    "radiation": "alpha (helium_4 nucleus)",
+    "provenance": "docs/ICE_ISOTOPES.md; rounded isotope atomic masses and first-step decay data"
+  },
+  {
+    "id": "uranium_238",
+    "element": "uranium",
+    "protons": 92,
+    "neutrons": 146,
+    "atomicMassDa": 238.0507884,
+    "halfLifeYears": 4468000000,
+    "daughter": "thorium_234",
+    "radiation": "alpha (helium_4 nucleus)",
+    "provenance": "docs/ICE_ISOTOPES.md; rounded isotope atomic masses and first-step decay data"
+  }
+]

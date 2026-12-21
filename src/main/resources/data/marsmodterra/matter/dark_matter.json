@@ -1,0 +1,10 @@
+{
+  "id": "cold_neutral_candidate",
+  "evidence": "SPECULATIVE",
+  "particleMassKg": null,
+  "densityKgM3": null,
+  "chargeE": 0,
+  "luminous": false,
+  "chemicallyReactive": false,
+  "provenance": "docs/DARK_MATTER.md; hypothetical candidate model, not a confirmed substance"
+}
