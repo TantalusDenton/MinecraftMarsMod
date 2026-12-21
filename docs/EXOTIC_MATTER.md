@@ -1,5 +1,11 @@
 # Exotic Matter Expansion — implementation ledger
 
+Version 1.1.0: [Survival production](SURVIVAL.md) supersedes the older
+creative-only/production backlog statements in the historical stage notes.
+The research fabricator supplies finite paid samples, direct timed beams,
+quantum fixtures and funded nuclear preparation. Containment and evidence limits
+still apply; full real-world accelerator/stellar physics is not claimed.
+
 Dense-matter stage: [DENSE_MATTER.md](DENSE_MATTER.md) supersedes Family H's
 metallic-hydrogen, electron-degenerate and neutron-star-like matter backlog.
 It adds microscopic contained-state experiments and finite safe decompression,

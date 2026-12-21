@@ -36,7 +36,7 @@ public final class QuantumContent {
                     var d=QuantumModel.get(kind);
                     lines.add(Component.literal(d.evidence()+" • "+d.element()+" reference"));
                     lines.add(Component.literal(kind==QuantumModel.Kind.RUBIDIUM_87_BEC
-                        ?"2000 Rb-87 atoms; externally prepared isotope-pure reference"
+                        ?"2000 separated Rb-87 atoms; prepare with the research fabricator"
                         :"Ordinary metal loop fixture; 1 mH calibrated inductance"));
                     lines.add(Component.literal("Critical reference: "+d.criticalTemperatureK()+" K; see quantum bench"));
                     lines.add(Component.literal("No quantum state retained outside powered instrument"));

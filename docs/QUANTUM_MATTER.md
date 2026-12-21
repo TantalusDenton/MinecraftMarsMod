@@ -28,9 +28,10 @@ quartz/diamond/quartz; iron/copper/iron. Obtaining it unlocks an advancement.
 Helium can also come from the existing Elementarium gas-bucket sampling/isotope
 analyzer progression. Actual Elementarium lead/niobium ingots work directly;
 no guessed IDs or duplicate metal elements are registered. Each ingot is held as
-one ordinary fixture and returned unchanged. Rb-87's isotope-pure 2000-atom
-reference and creative metal loops are externally prepared laboratory initial
-conditions. There is no survival Rb-87 isotope-separation/laser-cooling plant yet.
+one ordinary fixture and returned unchanged. Version 1.1.0 adds [Survival
+fabricator programs](SURVIVAL.md) for the 2000-atom Rb-87 reference and ordinary
+Pb/Nb loop fixtures, using declared trace-mineral sampling assumptions.
+Detailed mineral chemistry and laser-cooling plant engineering remain abstracted.
 
 Right-click the bench with a helium isotope cell, Rb-87 reference, or metal
 ingot/loop. It consumes exactly one source even in creative and returns that same

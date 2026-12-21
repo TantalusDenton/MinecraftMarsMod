@@ -61,9 +61,11 @@ Shift-empty-hand transfers the finite charge/record out once. Reloading and tran
 preserve age and outcomes; they never provide a fresh lifetime or new muons.
 Breaking the ordinary instrument drops its one finite sample/record.
 
-Muon cell production and accelerator/capture efficiency are not implemented.
-Creative reference cells initialize 1000 muons each as externally prepared laboratory
-initial conditions. There is no cheap survival recipe for muon rest mass.
+Version 1.1.0 adds [paid Survival muon/antimuon beams](SURVIVAL.md). The fabricator
+delivers directly into an adjacent prepared spectrometer, funding opposite-charge
+pair rest energy and assigning the partner to a beam dump. Detailed accelerator
+efficiency and transport remain abstracted. Creative references still initialize
+1000 muons for debugging; they are not required for Survival.
 
 ## Mean lifetimes and time scaling
 

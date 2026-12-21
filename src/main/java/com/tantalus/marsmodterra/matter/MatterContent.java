@@ -29,7 +29,9 @@ public final class MatterContent {
                     lines.add(Component.literal("1 kg H₂O reference • "+d.evidence()));
                     lines.add(Component.literal(d.crystalStructure()+" • "+d.opticalBehavior()));
                     lines.add(Component.literal("Reference density: "+d.si().get("densityKgM3")+" kg/m³"));
-                    lines.add(Component.literal("High-pressure item icons are creative references only."));
+                    lines.add(Component.literal("Capture this phase on paper in a loaded pressure chamber."));
+                    if(stack.hasTag() && stack.getTag().getBoolean("PhaseReport"))
+                        lines.add(Component.literal("Non-material report: "+stack.getTag().getDouble("RecordedK")+" K / "+stack.getTag().getDouble("RecordedPa")+" Pa; analyze it offhand."));
                     lines.add(Component.literal("Actual phase conversion occurs inside the chamber."));
                 }
             }));
@@ -42,12 +44,14 @@ public final class MatterContent {
         MuonContent.register(bus);
         QuantumContent.register(bus);
         DenseMatterContent.register(bus);
+        ResearchContent.register(bus);
         ENTITIES.register(bus);
         bus.addListener((FMLCommonSetupEvent event) -> event.enqueueWork(() -> {
             MatterCatalog.validateChemistry(); IsotopeCatalog.validate();
             MuonModel.validateChemistry();
             QuantumModel.validateChemistry();
             DenseMatterModel.validateChemistry();
+            ResearchPrograms.validate();
         }));
     }
     public static void display(CreativeModeTab.Output out) {
@@ -58,6 +62,7 @@ public final class MatterContent {
         MuonContent.display(out);
         QuantumContent.display(out);
         DenseMatterContent.display(out);
+        ResearchContent.display(out);
         out.accept(IsotopeContent.ANALYZER.get()); out.accept(IsotopeContent.MIXTURE.get());
         IsotopeContent.ITEMS.values().forEach(item -> out.accept(item.get()));
     }

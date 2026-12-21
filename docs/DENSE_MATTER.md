@@ -49,11 +49,10 @@ In game:
 The survival chamber recipe is iron/diamond/iron;
 netherite scrap/pressure chamber/netherite scrap;
 iron/redstone block/iron. It builds on the existing pressure chamber.
-Obtaining it unlocks an advancement. Protium and carbon-12 reuse existing isotope
-sample access; this stage does not introduce new elemental processing recipes.
-The neutron-rich card has **no survival manufacturing recipe**: it specifies an
-externally prepared finite laboratory initial condition, not a claim that
-Minecraft iron or compressed ordinary hydrogen cheaply makes stellar matter.
+Obtaining it unlocks an advancement. Version 1.1.0 supplies protium/C-12 cells
+and funded nuclear preparation cards through [Survival research](SURVIVAL.md).
+The nuclear card consumes finite C-12 feed and paid beam work; it is a preparation
+credit, not portable neutron-star material or a real stellar-containment device.
 
 | Control | Effect |
 | --- | --- |
@@ -275,7 +274,7 @@ The development-token Realms authorization notice and vanilla shader sampler
 warning were nonfatal; no claim of an authenticated multiplayer check is made.
 
 Manual in-world visual/gameplay exploration remains separate from the client
-startup and dedicated-server GameTests. Survival nuclear preparation, real stellar
+startup and dedicated-server GameTests. Full nuclear preparation engineering, real stellar
 confinement, full astrophysical/nuclear EOS and r-process transport remain
 unimplemented. Optional axion/vacuum/dark-energy field demonstrations, the Jovian
 addendum and optional degenerate Fermi gas remain outstanding.

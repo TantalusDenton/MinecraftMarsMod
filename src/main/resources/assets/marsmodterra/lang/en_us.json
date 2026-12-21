@@ -1,4 +1,9 @@
 {
+  "block.marsmodterra.research_fabricator": "Research Fabricator",
+  "item.marsmodterra.specimen_vial": "Empty Specimen Vial",
+  "item.marsmodterra.accelerator_core": "Confined Beam Accelerator Core",
+  "advancements.marsmodterra.survival_research.title": "Survival Research",
+  "advancements.marsmodterra.survival_research.description": "Build a finite-feed research fabricator",
   "block.marsmodterra.stellar_containment_chamber": "Stellar Matter Containment Chamber",
   "item.marsmodterra.nuclear_matter_reference": "Neutron-Rich Matter — Initial-Condition Card",
   "item.marsmodterra.nuclear_relaxation_record": "Nuclear Decompression — Outcome Record",

@@ -22,7 +22,10 @@ public final class IsotopeContent {
             var tool=player.getItemInHand(hand);
             if(level.isClientSide) return InteractionResultHolder.success(tool);
             var source=player.getItemInHand(hand==InteractionHand.MAIN_HAND?InteractionHand.OFF_HAND:InteractionHand.MAIN_HAND);
-            if(source.getItem() instanceof IsotopeSampleItem sample) {
+            if(source.hasTag() && source.getTag().getBoolean("PhaseReport")) {
+                player.displayClientMessage(Component.literal(source.getHoverName().getString()+" | "+
+                    source.getTag().getDouble("RecordedK")+" K | "+source.getTag().getDouble("RecordedPa")+" Pa | non-material record"),false);
+            } else if(source.getItem() instanceof IsotopeSampleItem sample) {
                 IsotopeSampleItem.update(source,level.getServer().overworld().getGameTime());
                 player.displayClientMessage(sample.analysis(source),false);
             } else if(source.is(MIXTURE.get()) && player.isShiftKeyDown()) {
