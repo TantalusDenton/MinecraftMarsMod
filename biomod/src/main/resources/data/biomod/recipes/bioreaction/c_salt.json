@@ -1,0 +1,24 @@
+{
+  "type": "biomod:bioreaction",
+  "title": "Salt from the elements",
+  "equation": "2 Na + Cl2 -> 2 NaCl",
+  "ingredients": [
+    {
+      "item": "ptmaterials:sodium_dust",
+      "count": 2
+    },
+    {
+      "item": "ptmaterials:chlorine_gas_bucket",
+      "count": 1
+    }
+  ],
+  "atp": 0,
+  "ticks": 60,
+  "results": [
+    {
+      "item": "biomod:salt",
+      "count": 2
+    }
+  ],
+  "note": "Not biological: a route for elemental sodium and chlorine."
+}

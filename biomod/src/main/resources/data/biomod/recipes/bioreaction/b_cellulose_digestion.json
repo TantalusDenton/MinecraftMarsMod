@@ -1,0 +1,23 @@
+{
+  "type": "biomod:bioreaction",
+  "title": "Cellulose digestion",
+  "equation": "C24H42O21 + 3 H2O -> 4 C6H12O6",
+  "ingredients": [
+    {
+      "item": "biomod:cellulose",
+      "count": 1
+    }
+  ],
+  "catalyst": {
+    "item": "biomod:cellulase"
+  },
+  "atp": 0,
+  "ticks": 160,
+  "results": [
+    {
+      "item": "biomod:glucose",
+      "count": 4
+    }
+  ],
+  "note": "Same atoms as starch, but only cellulase fits the beta bonds."
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "P",
+    "P",
+    "P"
+  ],
+  "key": {
+    "P": {
+      "item": "biomod:protein"
+    }
+  },
+  "result": {
+    "item": "biomod:collagen_matrix",
+    "count": 1
+  }
+}

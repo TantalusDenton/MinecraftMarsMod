@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "active=false": {
+      "model": "biomod:block/macrophage"
+    },
+    "active=true": {
+      "model": "biomod:block/macrophage_active"
+    }
+  }
+}

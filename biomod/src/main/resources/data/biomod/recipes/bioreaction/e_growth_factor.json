@@ -1,0 +1,40 @@
+{
+  "type": "biomod:bioreaction",
+  "title": "Growth factor secretion",
+  "equation": "protein + S -> folded growth factor",
+  "schematic": true,
+  "ingredients": [
+    {
+      "item": "biomod:protein",
+      "count": 2
+    },
+    {
+      "any": [
+        {
+          "item": "ptmaterials:sulfur_tiny_dust"
+        },
+        {
+          "item": "minecraft:gunpowder"
+        }
+      ],
+      "count": 1
+    }
+  ],
+  "catalyst": [
+    {
+      "item": "biomod:rough_er"
+    },
+    {
+      "item": "biomod:golgi_apparatus"
+    }
+  ],
+  "atp": -8,
+  "ticks": 100,
+  "results": [
+    {
+      "item": "biomod:growth_factor",
+      "count": 2
+    }
+  ],
+  "note": "Three disulfide bonds hold epidermal growth factor in shape."
+}

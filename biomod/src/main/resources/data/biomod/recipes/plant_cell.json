@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "WLW",
+    "CNO",
+    "WLW"
+  ],
+  "key": {
+    "W": {
+      "item": "biomod:cellulose_wall"
+    },
+    "L": {
+      "item": "biomod:chloroplast"
+    },
+    "C": {
+      "item": "biomod:cytoplasm"
+    },
+    "N": {
+      "item": "biomod:chromatin"
+    },
+    "O": {
+      "item": "biomod:mitochondrion"
+    }
+  },
+  "result": {
+    "item": "biomod:plant_cell",
+    "count": 4
+  }
+}

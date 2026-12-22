@@ -1,0 +1,11 @@
+{
+  "type": "leafworld:leaf",
+  "generator": {
+    "type": "minecraft:noise",
+    "settings": "leafworld:leaf",
+    "biome_source": {
+      "type": "minecraft:fixed",
+      "biome": "leafworld:mesophyll"
+    }
+  }
+}

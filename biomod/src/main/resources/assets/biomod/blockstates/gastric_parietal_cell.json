@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "active=false": {
+      "model": "biomod:block/gastric_parietal_cell"
+    },
+    "active=true": {
+      "model": "biomod:block/gastric_parietal_cell_active"
+    }
+  }
+}

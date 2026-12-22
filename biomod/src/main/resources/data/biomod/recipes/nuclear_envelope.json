@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "MPM",
+    "MPM"
+  ],
+  "key": {
+    "M": {
+      "item": "biomod:phospholipid_membrane"
+    },
+    "P": {
+      "item": "biomod:protein"
+    }
+  },
+  "result": {
+    "item": "biomod:nuclear_envelope",
+    "count": 4
+  }
+}

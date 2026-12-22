@@ -1,0 +1,30 @@
+{
+  "has_precipitation": false,
+  "temperature": 0.8,
+  "downfall": 0,
+  "effects": {
+    "fog_color": 10473322,
+    "sky_color": 12116090,
+    "water_color": 9426652,
+    "water_fog_color": 9426652
+  },
+  "carvers": {},
+  "features": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      "leafworld:palisade_cells",
+      "leafworld:spongy_cells"
+    ],
+    [],
+    []
+  ],
+  "spawners": {},
+  "spawn_costs": {}
+}

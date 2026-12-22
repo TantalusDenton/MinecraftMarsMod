@@ -1,0 +1,94 @@
+{
+  "aquifers_enabled": false,
+  "ore_veins_enabled": false,
+  "disable_mob_generation": true,
+  "legacy_random_source": false,
+  "default_block": {
+    "Name": "biomod:cellulose_wall"
+  },
+  "default_fluid": {
+    "Name": "minecraft:water"
+  },
+  "sea_level": 0,
+  "noise": {
+    "min_y": 0,
+    "height": 192,
+    "size_horizontal": 1,
+    "size_vertical": 1
+  },
+  "spawn_target": [],
+  "noise_router": {
+    "barrier": 0,
+    "fluid_level_floodedness": 0,
+    "fluid_level_spread": 0,
+    "lava": 0,
+    "temperature": 0,
+    "vegetation": 0,
+    "continents": 0,
+    "erosion": 0,
+    "depth": 0,
+    "ridges": 0,
+    "initial_density_without_jaggedness": 0,
+    "final_density": {
+      "type": "minecraft:interpolated",
+      "argument": {
+        "type": "minecraft:max",
+        "argument1": {
+          "type": "minecraft:max",
+          "argument1": {
+            "type": "minecraft:y_clamped_gradient",
+            "from_y": 4,
+            "to_y": 14,
+            "from_value": 1,
+            "to_value": -1
+          },
+          "argument2": {
+            "type": "minecraft:y_clamped_gradient",
+            "from_y": 150,
+            "to_y": 160,
+            "from_value": -1,
+            "to_value": 1
+          }
+        },
+        "argument2": {
+          "type": "minecraft:max",
+          "argument1": {
+            "type": "minecraft:add",
+            "argument1": 0.25,
+            "argument2": {
+              "type": "minecraft:mul",
+              "argument1": -1,
+              "argument2": {
+                "type": "minecraft:noise",
+                "noise": "leafworld:airspace",
+                "xz_scale": 1,
+                "y_scale": 1
+              }
+            }
+          },
+          "argument2": {
+            "type": "minecraft:y_clamped_gradient",
+            "from_y": 70,
+            "to_y": 84,
+            "from_value": -1,
+            "to_value": 1
+          }
+        }
+      }
+    },
+    "vein_toggle": 0,
+    "vein_ridged": 0,
+    "vein_gap": 0
+  },
+  "surface_rule": {
+    "type": "minecraft:sequence",
+    "sequence": [
+      {
+        "type": "minecraft:block",
+        "result_state": {
+          "Name": "biomod:cellulose_wall"
+        }
+      }
+    ]
+  }
+}

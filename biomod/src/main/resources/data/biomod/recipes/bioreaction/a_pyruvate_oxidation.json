@@ -1,0 +1,24 @@
+{
+  "type": "biomod:bioreaction",
+  "title": "Pyruvate oxidation",
+  "equation": "2 C3H4O3 + 5 O2 -> 6 CO2 + 4 H2O",
+  "aerated": true,
+  "ingredients": [
+    {
+      "item": "biomod:pyruvate",
+      "count": 2
+    }
+  ],
+  "catalyst": {
+    "item": "biomod:mitochondrion"
+  },
+  "atp": 25,
+  "ticks": 100,
+  "results": [
+    {
+      "item": "biomod:carbon_dioxide",
+      "count": 1
+    }
+  ],
+  "note": "Citric acid cycle and electron transport chain."
+}

@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "active=false": {
+      "model": "biomod:block/yeast_cell"
+    },
+    "active=true": {
+      "model": "biomod:block/yeast_cell"
+    }
+  }
+}

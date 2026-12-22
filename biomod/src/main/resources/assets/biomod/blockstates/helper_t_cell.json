@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "active=false": {
+      "model": "biomod:block/helper_t_cell"
+    },
+    "active=true": {
+      "model": "biomod:block/helper_t_cell_active"
+    }
+  }
+}

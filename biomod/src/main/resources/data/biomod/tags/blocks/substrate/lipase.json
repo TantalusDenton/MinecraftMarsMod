@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "biomod:adipocyte",
+    "biomod:mitochondrion",
+    "biomod:chloroplast",
+    "biomod:lysosome",
+    "biomod:phospholipid_membrane",
+    "biomod:nuclear_envelope",
+    "biomod:rough_er",
+    "biomod:golgi_apparatus",
+    "biomod:myelin"
+  ]
+}

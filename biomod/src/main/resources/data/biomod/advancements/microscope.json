@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "item": "biomod:microscope"
+    },
+    "title": {
+      "translate": "advancement.biomod.microscope"
+    },
+    "description": {
+      "translate": "advancement.biomod.microscope.desc"
+    },
+    "frame": "task"
+  },
+  "criteria": {
+    "has": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "biomod:microscope"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "parent": "biomod:root"
+}

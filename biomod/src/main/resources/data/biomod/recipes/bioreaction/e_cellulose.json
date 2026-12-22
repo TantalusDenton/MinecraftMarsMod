@@ -1,0 +1,23 @@
+{
+  "type": "biomod:bioreaction",
+  "title": "Cellulose synthesis",
+  "equation": "4 C6H12O6 -> C24H42O21 + 3 H2O",
+  "ingredients": [
+    {
+      "item": "biomod:glucose",
+      "count": 4
+    }
+  ],
+  "catalyst": {
+    "item": "biomod:plant_cell"
+  },
+  "atp": -8,
+  "ticks": 100,
+  "results": [
+    {
+      "item": "biomod:cellulose",
+      "count": 1
+    }
+  ],
+  "note": ""
+}

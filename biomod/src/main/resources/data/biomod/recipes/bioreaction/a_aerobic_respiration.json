@@ -1,0 +1,35 @@
+{
+  "type": "biomod:bioreaction",
+  "title": "Aerobic respiration",
+  "equation": "C6H12O6 + 6 O2 -> 6 CO2 + 6 H2O",
+  "aerated": true,
+  "ingredients": [
+    {
+      "item": "biomod:glucose",
+      "count": 1
+    }
+  ],
+  "catalyst": [
+    {
+      "item": "biomod:yeast_cell"
+    },
+    {
+      "item": "biomod:muscle_fiber"
+    },
+    {
+      "item": "biomod:hepatocyte"
+    },
+    {
+      "item": "biomod:bacterium"
+    }
+  ],
+  "atp": 30,
+  "ticks": 100,
+  "results": [
+    {
+      "item": "biomod:carbon_dioxide",
+      "count": 1
+    }
+  ],
+  "note": "Oxygen comes from the air next to the reactor. Fifteen times the ATP of fermentation."
+}

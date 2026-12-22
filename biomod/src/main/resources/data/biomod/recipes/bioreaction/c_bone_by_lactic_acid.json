@@ -1,0 +1,28 @@
+{
+  "type": "biomod:bioreaction",
+  "title": "Bone demineralisation (lactic acid)",
+  "equation": "Ca5HP3O13 + 10 C3H6O3 -> 5 CaC6H10O6 + 3 H3PO4 + H2O",
+  "ingredients": [
+    {
+      "item": "minecraft:bone_meal",
+      "count": 1
+    },
+    {
+      "item": "biomod:lactate",
+      "count": 10
+    }
+  ],
+  "atp": 0,
+  "ticks": 160,
+  "results": [
+    {
+      "item": "biomod:phosphate",
+      "count": 3
+    },
+    {
+      "item": "ptmaterials:calcium_tiny_dust",
+      "count": 5
+    }
+  ],
+  "note": "Calcium leaves as dissolved ions; Elementarium's calcium stands in for them."
+}

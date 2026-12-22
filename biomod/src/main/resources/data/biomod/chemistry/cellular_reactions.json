@@ -1,0 +1,273 @@
+[
+  {
+    "id": "aerobic_respiration",
+    "in": {
+      "glucose": 1,
+      "oxygen": 6
+    },
+    "out": {
+      "carbon_dioxide": 6,
+      "water": 6
+    },
+    "atp": 30,
+    "note": "Glycolysis, citric acid cycle and oxidative phosphorylation together."
+  },
+  {
+    "id": "anaerobic_glycolysis",
+    "in": {
+      "glucose": 1
+    },
+    "out": {
+      "lactate": 2
+    },
+    "atp": 2,
+    "anaerobic": true,
+    "note": "Runs when oxygen is short; lactate frees NAD+ for more glycolysis."
+  },
+  {
+    "id": "lactic_fermentation",
+    "in": {
+      "glucose": 1
+    },
+    "out": {
+      "lactate": 2
+    },
+    "atp": 2,
+    "note": "Red blood cells have no mitochondria, so they do this even in air."
+  },
+  {
+    "id": "alcoholic_fermentation",
+    "in": {
+      "glucose": 1
+    },
+    "out": {
+      "ethanol": 2,
+      "carbon_dioxide": 2
+    },
+    "atp": 2,
+    "anaerobic": true,
+    "note": "Yeast without oxygen."
+  },
+  {
+    "id": "pyruvate_oxidation",
+    "in": {
+      "pyruvate": 2,
+      "oxygen": 5
+    },
+    "out": {
+      "carbon_dioxide": 6,
+      "water": 4
+    },
+    "atp": 25,
+    "note": "What a mitochondrion does with the products of one glucose."
+  },
+  {
+    "id": "beta_oxidation",
+    "in": {
+      "fatty_acid": 1,
+      "oxygen": 23
+    },
+    "out": {
+      "carbon_dioxide": 16,
+      "water": 16
+    },
+    "atp": 106,
+    "note": "Palmitic acid burned two carbons at a time."
+  },
+  {
+    "id": "photosynthesis",
+    "in": {
+      "carbon_dioxide": 6,
+      "water": 6
+    },
+    "out": {
+      "glucose": 1,
+      "oxygen": 6
+    },
+    "atp": 0,
+    "light": 9,
+    "note": "Light supplies the energy."
+  },
+  {
+    "id": "glycogen_synthesis",
+    "in": {
+      "glucose": 1
+    },
+    "out": {
+      "glycogen": 1,
+      "water": 1
+    },
+    "atp": -2,
+    "only_above": {
+      "glucose": 24
+    },
+    "atp_floor": 60,
+    "note": "Storage of surplus glucose as glycogen, or starch in plants."
+  },
+  {
+    "id": "glycogen_breakdown",
+    "in": {
+      "glycogen": 1,
+      "water": 1
+    },
+    "out": {
+      "glucose": 1
+    },
+    "atp": 0,
+    "only_below": {
+      "glucose": 6
+    },
+    "note": "Stored glucose released when supplies run low."
+  },
+  {
+    "id": "starch_digestion",
+    "in": {
+      "glycogen": 1,
+      "water": 1
+    },
+    "out": {
+      "glucose": 1
+    },
+    "atp": 0,
+    "note": "Amylase and brush-border maltase."
+  },
+  {
+    "id": "protein_hydrolysis",
+    "in": {
+      "protein": 1,
+      "water": 1
+    },
+    "out": {
+      "amino_acid": 1
+    },
+    "atp": 0,
+    "note": "Peptidases release one residue."
+  },
+  {
+    "id": "fat_hydrolysis",
+    "in": {
+      "triglyceride": 1,
+      "water": 3
+    },
+    "out": {
+      "glycerol": 1,
+      "fatty_acid": 3
+    },
+    "atp": 0,
+    "note": "Lipase cuts all three ester bonds."
+  },
+  {
+    "id": "lipolysis",
+    "in": {
+      "triglyceride": 1,
+      "water": 3
+    },
+    "out": {
+      "glycerol": 1,
+      "fatty_acid": 3
+    },
+    "atp": 0,
+    "only_below": {
+      "fatty_acid": 6
+    },
+    "note": "Fat cells release fuel only while it is scarce."
+  },
+  {
+    "id": "gluconeogenesis",
+    "in": {
+      "lactate": 2
+    },
+    "out": {
+      "glucose": 1
+    },
+    "atp": -6,
+    "only_below": {
+      "glucose": 20
+    },
+    "atp_floor": 60,
+    "note": "The liver half of the Cori cycle."
+  },
+  {
+    "id": "amino_acid_oxidation",
+    "in": {
+      "amino_acid": 1,
+      "oxygen": 3
+    },
+    "out": {
+      "carbon_dioxide": 3,
+      "water": 2,
+      "ammonia": 1
+    },
+    "atp": 15,
+    "only_above": {
+      "amino_acid": 20
+    },
+    "note": "Alanine burned for energy, leaving toxic ammonia."
+  },
+  {
+    "id": "urea_cycle",
+    "in": {
+      "ammonia": 2,
+      "carbon_dioxide": 1
+    },
+    "out": {
+      "urea": 1,
+      "water": 1
+    },
+    "atp": -4,
+    "note": "Ammonia made safe for the blood."
+  },
+  {
+    "id": "catalase",
+    "in": {
+      "peroxide": 2
+    },
+    "out": {
+      "water": 2,
+      "oxygen": 1
+    },
+    "atp": 0,
+    "note": "Peroxide clean-up."
+  },
+  {
+    "id": "respiratory_burst",
+    "in": {
+      "glucose": 1,
+      "water": 6,
+      "oxygen": 12
+    },
+    "out": {
+      "carbon_dioxide": 6,
+      "peroxide": 12
+    },
+    "atp": 0,
+    "note": "Pentose phosphate pathway, NADPH oxidase and superoxide dismutase together. Runs when a phagocyte engulfs prey."
+  },
+  {
+    "id": "myeloperoxidase",
+    "in": {
+      "peroxide": 1,
+      "hydrochloric_acid": 1
+    },
+    "out": {
+      "hypochlorous_acid": 1,
+      "water": 1
+    },
+    "atp": 0,
+    "note": "Neutrophils make bleach."
+  },
+  {
+    "id": "acid_secretion",
+    "in": {
+      "salt": 1,
+      "carbon_dioxide": 1,
+      "water": 1
+    },
+    "out": {
+      "bicarbonate": 1,
+      "hydrochloric_acid": 1
+    },
+    "atp": -1,
+    "note": "Carbonic anhydrase and the H+/K+ ATPase."
+  }
+]

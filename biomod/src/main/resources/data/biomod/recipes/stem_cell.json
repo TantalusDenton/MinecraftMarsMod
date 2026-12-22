@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "MCM",
+    "ONO",
+    "MCM"
+  ],
+  "key": {
+    "M": {
+      "item": "biomod:phospholipid_membrane"
+    },
+    "C": {
+      "item": "biomod:cytoplasm"
+    },
+    "O": {
+      "item": "biomod:mitochondrion"
+    },
+    "N": {
+      "item": "biomod:chromatin"
+    }
+  },
+  "result": {
+    "item": "biomod:stem_cell",
+    "count": 4
+  }
+}

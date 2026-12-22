@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "APA",
+    "ACA",
+    "PAP"
+  ],
+  "key": {
+    "A": {
+      "item": "ptmaterials:calcium_tiny_dust"
+    },
+    "P": {
+      "item": "biomod:phosphate"
+    },
+    "C": {
+      "item": "biomod:collagen_matrix"
+    }
+  },
+  "result": {
+    "item": "biomod:bone_matrix",
+    "count": 2
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "type": "biomod:ellipsoid",
+  "config": {
+    "shell": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "biomod:plant_cell"
+      }
+    },
+    "filling": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "minecraft:air"
+      }
+    },
+    "radius": {
+      "type": "minecraft:uniform",
+      "value": {
+        "min_inclusive": 4,
+        "max_inclusive": 7
+      }
+    },
+    "height": {
+      "type": "minecraft:uniform",
+      "value": {
+        "min_inclusive": 4,
+        "max_inclusive": 7
+      }
+    },
+    "shell_thickness": 1,
+    "replaceable": "#biomod:tissue_or_open",
+    "core": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "biomod:chromatin"
+      }
+    },
+    "core_size": 0.3
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "active=false": {
+      "model": "biomod:block/plant_cell"
+    },
+    "active=true": {
+      "model": "biomod:block/plant_cell"
+    }
+  }
+}

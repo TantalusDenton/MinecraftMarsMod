@@ -1,0 +1,37 @@
+{
+  "type": "biomod:scatter",
+  "config": {
+    "cells": {
+      "type": "minecraft:weighted_state_provider",
+      "entries": [
+        {
+          "data": {
+            "Name": "biomod:neutrophil"
+          },
+          "weight": 6
+        },
+        {
+          "data": {
+            "Name": "biomod:helper_t_cell"
+          },
+          "weight": 2
+        },
+        {
+          "data": {
+            "Name": "biomod:b_cell"
+          },
+          "weight": 1
+        },
+        {
+          "data": {
+            "Name": "biomod:macrophage"
+          },
+          "weight": 1
+        }
+      ]
+    },
+    "tries": 4,
+    "spread": 7,
+    "replaceable": "biomod:blood_plasma"
+  }
+}

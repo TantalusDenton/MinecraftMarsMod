@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "biomod:plant_cell",
+    "biomod:yeast_cell",
+    "biomod:cellulose_wall"
+  ]
+}

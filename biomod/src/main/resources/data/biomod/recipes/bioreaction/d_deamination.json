@@ -1,0 +1,28 @@
+{
+  "type": "biomod:bioreaction",
+  "title": "Amino acid oxidation",
+  "equation": "2 C3H7NO2 + 6 O2 -> 6 CO2 + 4 H2O + 2 NH3",
+  "aerated": true,
+  "ingredients": [
+    {
+      "item": "biomod:amino_acid",
+      "count": 2
+    }
+  ],
+  "catalyst": {
+    "item": "biomod:hepatocyte"
+  },
+  "atp": 30,
+  "ticks": 100,
+  "results": [
+    {
+      "item": "biomod:ammonia",
+      "count": 2
+    },
+    {
+      "item": "biomod:carbon_dioxide",
+      "count": 1
+    }
+  ],
+  "note": "Burning protein leaves ammonia."
+}

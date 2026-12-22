@@ -1,0 +1,27 @@
+{
+  "type": "biomod:bioreaction",
+  "title": "Alcoholic fermentation",
+  "equation": "3 C6H12O6 -> 6 C2H6O + 6 CO2",
+  "ingredients": [
+    {
+      "item": "biomod:glucose",
+      "count": 3
+    }
+  ],
+  "catalyst": {
+    "item": "biomod:yeast_cell"
+  },
+  "atp": 6,
+  "ticks": 120,
+  "results": [
+    {
+      "item": "biomod:ethanol",
+      "count": 6
+    },
+    {
+      "item": "biomod:carbon_dioxide",
+      "count": 1
+    }
+  ],
+  "note": "Three glucose per batch, so the CO2 fills one flask of six."
+}

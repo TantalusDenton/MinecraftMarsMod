@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "biomod:stem_cell"
+    },
+    {
+      "item": "biomod:mitochondrion"
+    },
+    {
+      "item": "biomod:starch"
+    }
+  ],
+  "result": {
+    "item": "biomod:hepatocyte",
+    "count": 1
+  }
+}

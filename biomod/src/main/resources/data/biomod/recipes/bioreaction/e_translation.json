@@ -1,0 +1,23 @@
+{
+  "type": "biomod:bioreaction",
+  "title": "Translation",
+  "equation": "4 C3H7NO2 -> C12H22N4O5 + 3 H2O",
+  "ingredients": [
+    {
+      "item": "biomod:amino_acid",
+      "count": 4
+    }
+  ],
+  "catalyst": {
+    "item": "biomod:rough_er"
+  },
+  "atp": -16,
+  "ticks": 80,
+  "results": [
+    {
+      "item": "biomod:protein",
+      "count": 1
+    }
+  ],
+  "note": "Ribosomes spend about four ATP per amino acid."
+}

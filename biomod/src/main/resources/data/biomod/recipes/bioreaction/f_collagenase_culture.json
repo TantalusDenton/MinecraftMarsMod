@@ -1,0 +1,28 @@
+{
+  "type": "biomod:bioreaction",
+  "title": "Collagenase from a culture",
+  "equation": "3 protein -> collagenase",
+  "schematic": true,
+  "ingredients": [
+    {
+      "item": "biomod:protein",
+      "count": 3
+    },
+    {
+      "item": "minecraft:glass_bottle",
+      "count": 1
+    }
+  ],
+  "catalyst": {
+    "item": "biomod:bacterium"
+  },
+  "atp": -24,
+  "ticks": 200,
+  "results": [
+    {
+      "item": "biomod:collagenase",
+      "count": 1
+    }
+  ],
+  "note": "Industrial collagenase comes from Clostridium bacteria, which bring their own zinc."
+}

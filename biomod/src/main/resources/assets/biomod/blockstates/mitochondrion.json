@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "active=false": {
+      "model": "biomod:block/mitochondrion"
+    },
+    "active=true": {
+      "model": "biomod:block/mitochondrion"
+    }
+  }
+}

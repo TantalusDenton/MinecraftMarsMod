@@ -1,0 +1,50 @@
+{
+  "type": "biomod:ellipsoid",
+  "config": {
+    "shell": {
+      "type": "minecraft:weighted_state_provider",
+      "entries": [
+        {
+          "data": {
+            "Name": "biomod:chloroplast"
+          },
+          "weight": 5
+        },
+        {
+          "data": {
+            "Name": "biomod:cytoplasm"
+          },
+          "weight": 2
+        },
+        {
+          "data": {
+            "Name": "biomod:mitochondrion"
+          },
+          "weight": 1
+        }
+      ]
+    },
+    "filling": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "minecraft:air"
+      }
+    },
+    "radius": {
+      "type": "minecraft:uniform",
+      "value": {
+        "min_inclusive": 4,
+        "max_inclusive": 5
+      }
+    },
+    "height": {
+      "type": "minecraft:uniform",
+      "value": {
+        "min_inclusive": 12,
+        "max_inclusive": 16
+      }
+    },
+    "shell_thickness": 1,
+    "replaceable": "#biomod:tissue"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "type": "biomod:bioreaction",
+  "title": "Gastric acid secretion",
+  "equation": "NaCl + CO2 + H2O -> NaHCO3 + HCl",
+  "ingredients": [
+    {
+      "item": "biomod:salt",
+      "count": 6
+    },
+    {
+      "item": "biomod:carbon_dioxide",
+      "count": 1
+    }
+  ],
+  "catalyst": {
+    "item": "biomod:gastric_parietal_cell"
+  },
+  "atp": -6,
+  "ticks": 80,
+  "results": [
+    {
+      "item": "biomod:hydrochloric_acid",
+      "count": 6
+    }
+  ],
+  "note": "Six turnovers. The bicarbonate goes to the blood."
+}

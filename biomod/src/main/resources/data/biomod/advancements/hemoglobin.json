@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "item": "biomod:hemoglobin"
+    },
+    "title": {
+      "translate": "advancement.biomod.hemoglobin"
+    },
+    "description": {
+      "translate": "advancement.biomod.hemoglobin.desc"
+    },
+    "frame": "challenge"
+  },
+  "criteria": {
+    "has": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "biomod:hemoglobin"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "parent": "biomod:stem"
+}

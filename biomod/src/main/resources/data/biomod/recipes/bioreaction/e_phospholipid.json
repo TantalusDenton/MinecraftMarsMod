@@ -1,0 +1,39 @@
+{
+  "type": "biomod:bioreaction",
+  "title": "Phospholipid synthesis",
+  "equation": "C3H8O3 + 2 C16H32O2 + H3PO4 -> C35H69O8P + 3 H2O",
+  "ingredients": [
+    {
+      "item": "biomod:glycerol",
+      "count": 1
+    },
+    {
+      "item": "biomod:fatty_acid",
+      "count": 2
+    },
+    {
+      "item": "biomod:phosphate",
+      "count": 1
+    }
+  ],
+  "catalyst": [
+    {
+      "item": "biomod:yeast_cell"
+    },
+    {
+      "item": "biomod:hepatocyte"
+    },
+    {
+      "item": "biomod:rough_er"
+    }
+  ],
+  "atp": -5,
+  "ticks": 80,
+  "results": [
+    {
+      "item": "biomod:phospholipid",
+      "count": 1
+    }
+  ],
+  "note": "Phosphatidic acid, the parent of the membrane lipids."
+}

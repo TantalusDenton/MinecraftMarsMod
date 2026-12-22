@@ -1,0 +1,20 @@
+{
+  "replace": false,
+  "values": [
+    "biomod:red_blood_cell",
+    "biomod:neutrophil",
+    "biomod:macrophage",
+    "biomod:helper_t_cell",
+    "biomod:b_cell",
+    "biomod:platelet",
+    "biomod:endothelial_cell",
+    "biomod:enterocyte",
+    "biomod:gastric_parietal_cell",
+    "biomod:hepatocyte",
+    "biomod:muscle_fiber",
+    "biomod:neuron",
+    "biomod:stem_cell",
+    "biomod:cytoplasm",
+    "biomod:fibrin_clot"
+  ]
+}

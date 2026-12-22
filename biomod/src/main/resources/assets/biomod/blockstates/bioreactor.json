@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "running=false": {
+      "model": "biomod:block/bioreactor"
+    },
+    "running=true": {
+      "model": "biomod:block/bioreactor_on"
+    }
+  }
+}

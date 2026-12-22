@@ -1,0 +1,37 @@
+{
+  "type": "biomod:bioreaction",
+  "title": "Express nuclease",
+  "equation": "3 protein + cofactor -> nuclease",
+  "schematic": true,
+  "ingredients": [
+    {
+      "item": "biomod:protein",
+      "count": 3
+    },
+    {
+      "item": "ptmaterials:magnesium_tiny_dust",
+      "count": 1
+    },
+    {
+      "item": "minecraft:glass_bottle",
+      "count": 1
+    }
+  ],
+  "catalyst": [
+    {
+      "item": "biomod:rough_er"
+    },
+    {
+      "item": "biomod:yeast_cell"
+    }
+  ],
+  "atp": -24,
+  "ticks": 120,
+  "results": [
+    {
+      "item": "biomod:nuclease",
+      "count": 1
+    }
+  ],
+  "note": "Cofactor: magnesium holds the DNA backbone."
+}

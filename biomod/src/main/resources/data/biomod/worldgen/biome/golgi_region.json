@@ -1,0 +1,31 @@
+{
+  "has_precipitation": false,
+  "temperature": 0.8,
+  "downfall": 0,
+  "effects": {
+    "fog_color": 13149296,
+    "sky_color": 14201984,
+    "water_color": 9426652,
+    "water_fog_color": 9426652
+  },
+  "carvers": {},
+  "features": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      "biomod:vesicles",
+      "biomod:mitochondria",
+      "biomod:lysosomes"
+    ],
+    [],
+    []
+  ],
+  "spawners": {},
+  "spawn_costs": {}
+}

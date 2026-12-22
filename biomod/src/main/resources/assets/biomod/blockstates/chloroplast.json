@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "active=false": {
+      "model": "biomod:block/chloroplast"
+    },
+    "active=true": {
+      "model": "biomod:block/chloroplast"
+    }
+  }
+}

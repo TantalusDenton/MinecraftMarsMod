@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    "biomod:body",
+    "biomod:cell"
+  ]
+}

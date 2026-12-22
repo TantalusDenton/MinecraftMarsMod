@@ -1,0 +1,31 @@
+{
+  "has_precipitation": false,
+  "temperature": 0.8,
+  "downfall": 0,
+  "effects": {
+    "fog_color": 3816026,
+    "sky_color": 4868714,
+    "water_color": 14201946,
+    "water_fog_color": 14201946
+  },
+  "carvers": {},
+  "features": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      "biomod:red_blood_cells",
+      "biomod:white_blood_cells",
+      "biomod:platelets"
+    ],
+    [],
+    []
+  ],
+  "spawners": {},
+  "spawn_costs": {}
+}

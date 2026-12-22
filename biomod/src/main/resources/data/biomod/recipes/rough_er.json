@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "RPR",
+    "MMM",
+    "RPR"
+  ],
+  "key": {
+    "R": {
+      "item": "biomod:nucleotide"
+    },
+    "P": {
+      "item": "biomod:protein"
+    },
+    "M": {
+      "item": "biomod:phospholipid_membrane"
+    }
+  },
+  "result": {
+    "item": "biomod:rough_er",
+    "count": 2
+  }
+}

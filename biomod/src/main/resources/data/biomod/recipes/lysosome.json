@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " M ",
+    "MEM",
+    " M "
+  ],
+  "key": {
+    "M": {
+      "item": "biomod:phospholipid_membrane"
+    },
+    "E": [
+      {
+        "item": "biomod:trypsin"
+      },
+      {
+        "item": "biomod:lipase"
+      },
+      {
+        "item": "biomod:lysozyme"
+      }
+    ]
+  },
+  "result": {
+    "item": "biomod:lysosome",
+    "count": 2
+  }
+}

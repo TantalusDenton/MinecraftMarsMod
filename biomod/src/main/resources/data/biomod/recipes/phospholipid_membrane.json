@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "PPP",
+    "PPP"
+  ],
+  "key": {
+    "P": {
+      "item": "biomod:phospholipid"
+    }
+  },
+  "result": {
+    "item": "biomod:phospholipid_membrane",
+    "count": 4
+  }
+}

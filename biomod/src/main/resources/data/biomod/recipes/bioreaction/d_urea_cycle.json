@@ -1,0 +1,23 @@
+{
+  "type": "biomod:bioreaction",
+  "title": "Urea cycle",
+  "equation": "2 NH3 + CO2 -> CH4N2O + H2O",
+  "ingredients": [
+    {
+      "item": "biomod:ammonia",
+      "count": 2
+    }
+  ],
+  "catalyst": {
+    "item": "biomod:hepatocyte"
+  },
+  "atp": -4,
+  "ticks": 100,
+  "results": [
+    {
+      "item": "biomod:urea",
+      "count": 1
+    }
+  ],
+  "note": "CO2 comes from bicarbonate in the medium."
+}

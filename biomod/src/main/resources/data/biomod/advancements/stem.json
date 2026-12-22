@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "item": "biomod:stem_cell"
+    },
+    "title": {
+      "translate": "advancement.biomod.stem"
+    },
+    "description": {
+      "translate": "advancement.biomod.stem.desc"
+    },
+    "frame": "goal"
+  },
+  "criteria": {
+    "has": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "biomod:stem_cell"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "parent": "biomod:atp"
+}

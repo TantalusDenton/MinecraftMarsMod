@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:air",
+    "minecraft:cave_air",
+    "biomod:blood_plasma",
+    "biomod:cytosol"
+  ]
+}

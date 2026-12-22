@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "active=false": {
+      "model": "biomod:block/red_blood_cell"
+    },
+    "active=true": {
+      "model": "biomod:block/red_blood_cell_active"
+    }
+  }
+}

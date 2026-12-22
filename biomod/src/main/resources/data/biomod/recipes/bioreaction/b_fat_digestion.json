@@ -1,0 +1,32 @@
+{
+  "type": "biomod:bioreaction",
+  "title": "Fat digestion",
+  "equation": "C51H98O6 + 3 H2O -> C3H8O3 + 3 C16H32O2",
+  "ingredients": [
+    {
+      "item": "biomod:triglyceride",
+      "count": 1
+    }
+  ],
+  "catalyst": [
+    {
+      "item": "biomod:lipase"
+    },
+    {
+      "item": "biomod:enterocyte"
+    }
+  ],
+  "atp": 0,
+  "ticks": 80,
+  "results": [
+    {
+      "item": "biomod:glycerol",
+      "count": 1
+    },
+    {
+      "item": "biomod:fatty_acid",
+      "count": 3
+    }
+  ],
+  "note": ""
+}

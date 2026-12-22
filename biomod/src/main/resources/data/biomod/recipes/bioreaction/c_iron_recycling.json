@@ -1,0 +1,29 @@
+{
+  "type": "biomod:bioreaction",
+  "title": "Hemoglobin recycling",
+  "equation": "hemoglobin + O2 -> 4 globin + 4 Fe + 4 biliverdin + 4 CO",
+  "schematic": true,
+  "aerated": true,
+  "ingredients": [
+    {
+      "item": "biomod:hemoglobin",
+      "count": 1
+    }
+  ],
+  "catalyst": {
+    "item": "biomod:macrophage"
+  },
+  "atp": 0,
+  "ticks": 160,
+  "results": [
+    {
+      "item": "biomod:protein",
+      "count": 4
+    },
+    {
+      "item": "minecraft:iron_nugget",
+      "count": 4
+    }
+  ],
+  "note": "Heme oxygenase in macrophages returns the iron of old red cells."
+}

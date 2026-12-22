@@ -1,0 +1,33 @@
+{
+  "type": "biomod:bioreaction",
+  "title": "Porphyrin synthesis",
+  "equation": "8 glycine + 8 succinyl-CoA -> protoporphyrin IX",
+  "schematic": true,
+  "ingredients": [
+    {
+      "item": "biomod:amino_acid",
+      "count": 8
+    },
+    {
+      "item": "biomod:pyruvate",
+      "count": 4
+    }
+  ],
+  "catalyst": [
+    {
+      "item": "biomod:mitochondrion"
+    },
+    {
+      "item": "biomod:yeast_cell"
+    }
+  ],
+  "atp": -8,
+  "ticks": 160,
+  "results": [
+    {
+      "item": "biomod:protoporphyrin",
+      "count": 1
+    }
+  ],
+  "note": "Starts and ends in the mitochondrion."
+}

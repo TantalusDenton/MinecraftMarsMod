@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "PKP",
+    "PWP",
+    "PSP"
+  ],
+  "key": {
+    "P": {
+      "item": "biomod:protein"
+    },
+    "K": [
+      {
+        "item": "ptmaterials:potassium_tiny_dust"
+      },
+      {
+        "item": "minecraft:dried_kelp"
+      }
+    ],
+    "W": {
+      "item": "minecraft:water_bucket"
+    },
+    "S": {
+      "item": "biomod:salt"
+    }
+  },
+  "result": {
+    "item": "biomod:cytoplasm",
+    "count": 8
+  }
+}

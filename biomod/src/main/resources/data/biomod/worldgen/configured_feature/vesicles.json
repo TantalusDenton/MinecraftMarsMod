@@ -1,0 +1,33 @@
+{
+  "type": "biomod:ellipsoid",
+  "config": {
+    "shell": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "biomod:phospholipid_membrane"
+      }
+    },
+    "filling": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "biomod:cytosol"
+      }
+    },
+    "radius": {
+      "type": "minecraft:uniform",
+      "value": {
+        "min_inclusive": 1,
+        "max_inclusive": 3
+      }
+    },
+    "height": {
+      "type": "minecraft:uniform",
+      "value": {
+        "min_inclusive": 1,
+        "max_inclusive": 3
+      }
+    },
+    "shell_thickness": 1,
+    "replaceable": "minecraft:air"
+  }
+}

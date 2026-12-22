@@ -1,0 +1,23 @@
+{
+  "type": "biomod:bioreaction",
+  "title": "Gluconeogenesis (Cori cycle)",
+  "equation": "2 C3H6O3 -> C6H12O6",
+  "ingredients": [
+    {
+      "item": "biomod:lactate",
+      "count": 2
+    }
+  ],
+  "catalyst": {
+    "item": "biomod:hepatocyte"
+  },
+  "atp": -6,
+  "ticks": 100,
+  "results": [
+    {
+      "item": "biomod:glucose",
+      "count": 1
+    }
+  ],
+  "note": "The liver pays six ATP to turn muscle lactate back into glucose."
+}

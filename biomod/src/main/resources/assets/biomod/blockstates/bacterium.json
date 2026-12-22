@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "active=false": {
+      "model": "biomod:block/bacterium"
+    },
+    "active=true": {
+      "model": "biomod:block/bacterium_active"
+    }
+  }
+}

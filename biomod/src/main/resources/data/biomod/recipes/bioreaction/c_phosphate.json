@@ -1,0 +1,21 @@
+{
+  "type": "biomod:bioreaction",
+  "title": "Phosphorus oxidation",
+  "equation": "4 P + 5 O2 + 6 H2O -> 4 H3PO4",
+  "aerated": true,
+  "ingredients": [
+    {
+      "item": "ptmaterials:phosphorus_dust",
+      "count": 4
+    }
+  ],
+  "atp": 0,
+  "ticks": 100,
+  "results": [
+    {
+      "item": "biomod:phosphate",
+      "count": 4
+    }
+  ],
+  "note": "Not biological: a route for elemental phosphorus."
+}

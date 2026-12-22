@@ -1,0 +1,106 @@
+{
+  "dimensions": {
+    "minecraft:overworld": {
+      "type": "biomod:cell",
+      "generator": {
+        "type": "minecraft:noise",
+        "settings": "biomod:cell",
+        "biome_source": {
+          "type": "minecraft:multi_noise",
+          "biomes": [
+            {
+              "biome": "biomod:golgi_region",
+              "parameters": {
+                "temperature": [
+                  0.35,
+                  2
+                ],
+                "humidity": [
+                  -2,
+                  2
+                ],
+                "continentalness": [
+                  -2,
+                  2
+                ],
+                "erosion": [
+                  -2,
+                  2
+                ],
+                "depth": [
+                  -2,
+                  2
+                ],
+                "weirdness": [
+                  -2,
+                  2
+                ],
+                "offset": 0
+              }
+            },
+            {
+              "biome": "biomod:cytoplasm",
+              "parameters": {
+                "temperature": [
+                  -0.2,
+                  0.35
+                ],
+                "humidity": [
+                  -2,
+                  2
+                ],
+                "continentalness": [
+                  -2,
+                  2
+                ],
+                "erosion": [
+                  -2,
+                  2
+                ],
+                "depth": [
+                  -2,
+                  2
+                ],
+                "weirdness": [
+                  -2,
+                  2
+                ],
+                "offset": 0
+              }
+            },
+            {
+              "biome": "biomod:perinuclear",
+              "parameters": {
+                "temperature": [
+                  -2,
+                  -0.2
+                ],
+                "humidity": [
+                  -2,
+                  2
+                ],
+                "continentalness": [
+                  -2,
+                  2
+                ],
+                "erosion": [
+                  -2,
+                  2
+                ],
+                "depth": [
+                  -2,
+                  2
+                ],
+                "weirdness": [
+                  -2,
+                  2
+                ],
+                "offset": 0
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "item": "biomod:bioreactor"
+    },
+    "title": {
+      "translate": "advancement.biomod.root"
+    },
+    "description": {
+      "translate": "advancement.biomod.root.desc"
+    },
+    "frame": "task",
+    "background": "biomod:textures/block/cytoplasm.png"
+  },
+  "criteria": {
+    "has": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "biomod:bioreactor"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

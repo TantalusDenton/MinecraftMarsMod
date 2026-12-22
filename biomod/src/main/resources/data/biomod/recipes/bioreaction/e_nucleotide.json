@@ -1,0 +1,40 @@
+{
+  "type": "biomod:bioreaction",
+  "title": "Nucleotide synthesis",
+  "equation": "glucose + amino acids + phosphate -> nucleotide",
+  "schematic": true,
+  "ingredients": [
+    {
+      "item": "biomod:glucose",
+      "count": 1
+    },
+    {
+      "item": "biomod:amino_acid",
+      "count": 2
+    },
+    {
+      "item": "biomod:phosphate",
+      "count": 1
+    }
+  ],
+  "catalyst": [
+    {
+      "item": "biomod:yeast_cell"
+    },
+    {
+      "item": "biomod:hepatocyte"
+    },
+    {
+      "item": "biomod:stem_cell"
+    }
+  ],
+  "atp": -12,
+  "ticks": 120,
+  "results": [
+    {
+      "item": "biomod:nucleotide",
+      "count": 2
+    }
+  ],
+  "note": "Ribose from glucose, bases from amino acids."
+}

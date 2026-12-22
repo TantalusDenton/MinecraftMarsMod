@@ -1,0 +1,28 @@
+{
+  "type": "biomod:bioreaction",
+  "title": "Starch digestion",
+  "equation": "C24H42O21 + 3 H2O -> 4 C6H12O6",
+  "ingredients": [
+    {
+      "item": "biomod:starch",
+      "count": 1
+    }
+  ],
+  "catalyst": [
+    {
+      "item": "biomod:amylase"
+    },
+    {
+      "item": "biomod:enterocyte"
+    }
+  ],
+  "atp": 0,
+  "ticks": 60,
+  "results": [
+    {
+      "item": "biomod:glucose",
+      "count": 4
+    }
+  ],
+  "note": "A four-glucose piece of starch."
+}

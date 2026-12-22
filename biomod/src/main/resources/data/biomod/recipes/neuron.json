@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "biomod:stem_cell"
+    },
+    {
+      "item": "biomod:myelin"
+    },
+    {
+      "item": "biomod:salt"
+    }
+  ],
+  "result": {
+    "item": "biomod:neuron",
+    "count": 1
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "NNN",
+    "PPP",
+    "NNN"
+  ],
+  "key": {
+    "N": {
+      "item": "biomod:nucleotide"
+    },
+    "P": {
+      "item": "biomod:protein"
+    }
+  },
+  "result": {
+    "item": "biomod:chromatin",
+    "count": 2
+  }
+}

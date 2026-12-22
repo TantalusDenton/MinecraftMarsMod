@@ -1,0 +1,57 @@
+{
+  "type": "biomod:ellipsoid",
+  "config": {
+    "shell": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "biomod:nuclear_envelope"
+      }
+    },
+    "filling": {
+      "type": "minecraft:weighted_state_provider",
+      "entries": [
+        {
+          "data": {
+            "Name": "biomod:chromatin"
+          },
+          "weight": 3
+        },
+        {
+          "data": {
+            "Name": "biomod:cytoplasm"
+          },
+          "weight": 1
+        },
+        {
+          "data": {
+            "Name": "minecraft:air"
+          },
+          "weight": 5
+        }
+      ]
+    },
+    "radius": {
+      "type": "minecraft:uniform",
+      "value": {
+        "min_inclusive": 12,
+        "max_inclusive": 14
+      }
+    },
+    "height": {
+      "type": "minecraft:uniform",
+      "value": {
+        "min_inclusive": 11,
+        "max_inclusive": 14
+      }
+    },
+    "shell_thickness": 1,
+    "replaceable": "#biomod:tissue_or_open",
+    "core": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "biomod:chromatin"
+      }
+    },
+    "core_size": 0.35
+  }
+}

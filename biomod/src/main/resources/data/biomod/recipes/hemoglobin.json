@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "GHG",
+    "H H",
+    "GHG"
+  ],
+  "key": {
+    "G": {
+      "item": "biomod:protein"
+    },
+    "H": {
+      "item": "biomod:heme"
+    }
+  },
+  "result": {
+    "item": "biomod:hemoglobin",
+    "count": 1
+  }
+}

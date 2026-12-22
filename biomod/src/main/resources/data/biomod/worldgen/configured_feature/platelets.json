@@ -1,0 +1,14 @@
+{
+  "type": "biomod:scatter",
+  "config": {
+    "cells": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "biomod:platelet"
+      }
+    },
+    "tries": 8,
+    "spread": 7,
+    "replaceable": "biomod:blood_plasma"
+  }
+}

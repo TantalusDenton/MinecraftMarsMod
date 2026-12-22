@@ -1,0 +1,28 @@
+{
+  "type": "biomod:bioreaction",
+  "title": "Bone demineralisation (HCl)",
+  "equation": "Ca5HP3O13 + 10 HCl -> 5 CaCl2 + 3 H3PO4 + H2O",
+  "ingredients": [
+    {
+      "item": "minecraft:bone_meal",
+      "count": 1
+    },
+    {
+      "item": "biomod:hydrochloric_acid",
+      "count": 10
+    }
+  ],
+  "atp": 0,
+  "ticks": 60,
+  "results": [
+    {
+      "item": "biomod:phosphate",
+      "count": 3
+    },
+    {
+      "item": "ptmaterials:calcium_tiny_dust",
+      "count": 5
+    }
+  ],
+  "note": "What an osteoclast does under its ruffled border."
+}

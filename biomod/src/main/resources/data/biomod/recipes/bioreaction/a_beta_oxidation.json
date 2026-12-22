@@ -1,0 +1,24 @@
+{
+  "type": "biomod:bioreaction",
+  "title": "Beta oxidation of palmitate",
+  "equation": "C16H32O2 + 23 O2 -> 16 CO2 + 16 H2O",
+  "aerated": true,
+  "ingredients": [
+    {
+      "item": "biomod:fatty_acid",
+      "count": 1
+    }
+  ],
+  "catalyst": {
+    "item": "biomod:mitochondrion"
+  },
+  "atp": 106,
+  "ticks": 200,
+  "results": [
+    {
+      "item": "biomod:carbon_dioxide",
+      "count": 2
+    }
+  ],
+  "note": "Fat holds far more energy than sugar. Two flasks catch 12 of the 16 CO2; the rest escapes."
+}

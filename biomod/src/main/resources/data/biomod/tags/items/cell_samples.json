@@ -1,0 +1,16 @@
+{
+  "replace": false,
+  "values": [
+    "biomod:stem_cell",
+    "biomod:plant_cell",
+    "biomod:yeast_cell",
+    "biomod:bacterium",
+    "biomod:mitochondrion",
+    "biomod:chloroplast",
+    "biomod:lysosome",
+    "biomod:cytoplasm",
+    "biomod:chromatin",
+    "biomod:rough_er",
+    "biomod:golgi_apparatus"
+  ]
+}

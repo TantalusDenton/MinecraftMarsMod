@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "H",
+    "H",
+    "B"
+  ],
+  "key": {
+    "H": {
+      "item": "biomod:hydrochloric_acid"
+    },
+    "B": {
+      "item": "minecraft:glass_bottle"
+    }
+  },
+  "result": {
+    "item": "biomod:acid_applicator",
+    "count": 1
+  }
+}

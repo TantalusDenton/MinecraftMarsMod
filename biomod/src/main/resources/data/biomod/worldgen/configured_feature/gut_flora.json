@@ -1,0 +1,14 @@
+{
+  "type": "biomod:scatter",
+  "config": {
+    "cells": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "biomod:bacterium"
+      }
+    },
+    "tries": 1,
+    "spread": 0,
+    "replaceable": "minecraft:air"
+  }
+}

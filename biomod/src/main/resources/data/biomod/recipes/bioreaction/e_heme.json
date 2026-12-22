@@ -1,0 +1,27 @@
+{
+  "type": "biomod:bioreaction",
+  "title": "Iron insertion (ferrochelatase)",
+  "equation": "Fe^2+ + C34H34N4O4 -> C34H32FeN4O4 + 2 H^+",
+  "ingredients": [
+    {
+      "item": "minecraft:iron_nugget",
+      "count": 1
+    },
+    {
+      "item": "biomod:protoporphyrin",
+      "count": 1
+    }
+  ],
+  "catalyst": {
+    "item": "biomod:mitochondrion"
+  },
+  "atp": 0,
+  "ticks": 80,
+  "results": [
+    {
+      "item": "biomod:heme",
+      "count": 1
+    }
+  ],
+  "note": "One iron per heme, four per hemoglobin."
+}

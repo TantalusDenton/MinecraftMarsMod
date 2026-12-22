@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "MMM",
+    "GPG",
+    "MMM"
+  ],
+  "key": {
+    "M": {
+      "item": "biomod:phospholipid_membrane"
+    },
+    "G": [
+      {
+        "item": "ptmaterials:magnesium_tiny_dust"
+      },
+      {
+        "tag": "minecraft:leaves"
+      }
+    ],
+    "P": {
+      "item": "biomod:protein"
+    }
+  },
+  "result": {
+    "item": "biomod:chloroplast",
+    "count": 2
+  }
+}

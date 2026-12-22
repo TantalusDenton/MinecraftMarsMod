@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "biomod:stem_cell"
+    },
+    {
+      "item": "biomod:phospholipid_membrane"
+    }
+  ],
+  "result": {
+    "item": "biomod:endothelial_cell",
+    "count": 2
+  }
+}

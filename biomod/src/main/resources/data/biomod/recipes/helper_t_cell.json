@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "biomod:stem_cell"
+    },
+    {
+      "item": "biomod:growth_factor"
+    }
+  ],
+  "result": {
+    "item": "biomod:helper_t_cell",
+    "count": 1
+  }
+}

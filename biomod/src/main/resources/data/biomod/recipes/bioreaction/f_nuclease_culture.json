@@ -1,0 +1,28 @@
+{
+  "type": "biomod:bioreaction",
+  "title": "Nuclease from a culture",
+  "equation": "3 protein -> nuclease",
+  "schematic": true,
+  "ingredients": [
+    {
+      "item": "biomod:protein",
+      "count": 3
+    },
+    {
+      "item": "minecraft:glass_bottle",
+      "count": 1
+    }
+  ],
+  "catalyst": {
+    "item": "biomod:bacterium"
+  },
+  "atp": -24,
+  "ticks": 200,
+  "results": [
+    {
+      "item": "biomod:nuclease",
+      "count": 1
+    }
+  ],
+  "note": "Bacteria secrete nucleases to feed on stray DNA."
+}

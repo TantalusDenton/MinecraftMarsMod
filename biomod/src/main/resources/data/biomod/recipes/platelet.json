@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "biomod:stem_cell"
+    },
+    {
+      "item": "ptmaterials:calcium_tiny_dust"
+    }
+  ],
+  "result": {
+    "item": "biomod:platelet",
+    "count": 8
+  }
+}

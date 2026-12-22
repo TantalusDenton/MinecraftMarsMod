@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "biomod:vessel_bed",
+    "biomod:bone_marrow",
+    "biomod:gut",
+    "biomod:nervous_tissue",
+    "biomod:skeletal_muscle",
+    "biomod:lung",
+    "biomod:cytoplasm",
+    "biomod:perinuclear",
+    "biomod:golgi_region"
+  ]
+}

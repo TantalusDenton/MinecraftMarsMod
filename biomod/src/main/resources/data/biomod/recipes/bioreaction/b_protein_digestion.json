@@ -1,0 +1,31 @@
+{
+  "type": "biomod:bioreaction",
+  "title": "Protein digestion",
+  "equation": "C12H22N4O5 + 3 H2O -> 4 C3H7NO2",
+  "ingredients": [
+    {
+      "item": "biomod:protein",
+      "count": 1
+    }
+  ],
+  "catalyst": [
+    {
+      "item": "biomod:trypsin"
+    },
+    {
+      "item": "biomod:pepsin"
+    },
+    {
+      "item": "biomod:enterocyte"
+    }
+  ],
+  "atp": 0,
+  "ticks": 60,
+  "results": [
+    {
+      "item": "biomod:amino_acid",
+      "count": 4
+    }
+  ],
+  "note": "Shown for a four-alanine peptide."
+}

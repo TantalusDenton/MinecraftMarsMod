@@ -1,0 +1,28 @@
+{
+  "type": "biomod:bioreaction",
+  "title": "Sucrose inversion",
+  "equation": "C12H22O11 + H2O -> 2 C6H12O6",
+  "ingredients": [
+    {
+      "item": "minecraft:sugar",
+      "count": 1
+    }
+  ],
+  "catalyst": [
+    {
+      "item": "biomod:yeast_cell"
+    },
+    {
+      "item": "biomod:enterocyte"
+    }
+  ],
+  "atp": 0,
+  "ticks": 60,
+  "results": [
+    {
+      "item": "biomod:glucose",
+      "count": 2
+    }
+  ],
+  "note": "Gives glucose and fructose; both feed glycolysis, so both count as glucose here."
+}

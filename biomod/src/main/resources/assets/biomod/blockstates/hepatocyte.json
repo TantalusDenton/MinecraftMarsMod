@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "active=false": {
+      "model": "biomod:block/hepatocyte"
+    },
+    "active=true": {
+      "model": "biomod:block/hepatocyte"
+    }
+  }
+}

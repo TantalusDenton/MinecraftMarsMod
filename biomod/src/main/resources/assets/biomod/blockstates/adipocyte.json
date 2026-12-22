@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "active=false": {
+      "model": "biomod:block/adipocyte"
+    },
+    "active=true": {
+      "model": "biomod:block/adipocyte"
+    }
+  }
+}

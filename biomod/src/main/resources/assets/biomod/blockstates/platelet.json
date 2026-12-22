@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "active=false": {
+      "model": "biomod:block/platelet"
+    },
+    "active=true": {
+      "model": "biomod:block/platelet"
+    }
+  }
+}

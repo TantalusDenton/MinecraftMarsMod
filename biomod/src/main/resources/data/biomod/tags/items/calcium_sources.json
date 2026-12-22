@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "ptmaterials:calcium_dust",
+    "ptmaterials:calcium_small_dust",
+    "ptmaterials:calcium_tiny_dust"
+  ]
+}

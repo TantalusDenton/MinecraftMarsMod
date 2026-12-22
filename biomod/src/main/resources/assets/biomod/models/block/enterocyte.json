@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "biomod:block/enterocyte_top",
+    "side": "biomod:block/enterocyte_side",
+    "bottom": "biomod:block/collagen_matrix"
+  }
+}

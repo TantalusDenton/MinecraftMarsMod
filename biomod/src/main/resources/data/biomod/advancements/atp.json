@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "item": "biomod:ethanol"
+    },
+    "title": {
+      "translate": "advancement.biomod.atp"
+    },
+    "description": {
+      "translate": "advancement.biomod.atp.desc"
+    },
+    "frame": "task"
+  },
+  "criteria": {
+    "has": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "biomod:ethanol"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "parent": "biomod:root"
+}

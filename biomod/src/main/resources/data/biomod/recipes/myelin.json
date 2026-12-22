@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "LLL",
+    "LPL",
+    "LLL"
+  ],
+  "key": {
+    "L": {
+      "item": "biomod:phospholipid"
+    },
+    "P": {
+      "item": "biomod:protein"
+    }
+  },
+  "result": {
+    "item": "biomod:myelin",
+    "count": 4
+  }
+}

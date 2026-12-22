@@ -1,0 +1,40 @@
+{
+  "type": "biomod:ellipsoid",
+  "config": {
+    "shell": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "biomod:phospholipid_membrane"
+      }
+    },
+    "filling": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "minecraft:air"
+      }
+    },
+    "radius": {
+      "type": "minecraft:uniform",
+      "value": {
+        "min_inclusive": 3,
+        "max_inclusive": 7
+      }
+    },
+    "height": {
+      "type": "minecraft:uniform",
+      "value": {
+        "min_inclusive": 2,
+        "max_inclusive": 4
+      }
+    },
+    "shell_thickness": 1,
+    "replaceable": "#biomod:tissue_or_open",
+    "core": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "biomod:mitochondrion"
+      }
+    },
+    "core_size": 0.72
+  }
+}

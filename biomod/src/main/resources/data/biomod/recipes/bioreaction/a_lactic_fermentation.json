@@ -1,0 +1,31 @@
+{
+  "type": "biomod:bioreaction",
+  "title": "Lactic acid fermentation",
+  "equation": "C6H12O6 -> 2 C3H6O3",
+  "ingredients": [
+    {
+      "item": "biomod:glucose",
+      "count": 1
+    }
+  ],
+  "catalyst": [
+    {
+      "item": "biomod:bacterium"
+    },
+    {
+      "item": "biomod:red_blood_cell"
+    },
+    {
+      "item": "biomod:muscle_fiber"
+    }
+  ],
+  "atp": 2,
+  "ticks": 60,
+  "results": [
+    {
+      "item": "biomod:lactate",
+      "count": 2
+    }
+  ],
+  "note": ""
+}
